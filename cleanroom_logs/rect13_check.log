@@ -1,0 +1,15 @@
+progress: 500000 grids checked, all so far contain a rectangle
+progress: 1000000 grids checked, all so far contain a rectangle
+progress: 1500000 grids checked, all so far contain a rectangle
+progress: 2000000 grids checked, all so far contain a rectangle
+progress: 2500000 grids checked, all so far contain a rectangle
+progress: 3000000 grids checked, all so far contain a rectangle
+progress: 3500000 grids checked, all so far contain a rectangle
+progress: 4000000 grids checked, all so far contain a rectangle
+progress: 4500000 grids checked, all so far contain a rectangle
+progress: 5000000 grids checked, all so far contain a rectangle
+grids with exactly 13 filled cells tested: 5200300
+expected count C(25,13):                   5200300
+grids containing a filled-corner rectangle: 5200300
+grids WITHOUT one (must be 0):              0
+ALL 5200300 GRIDS CONTAIN A FILLED-CORNER RECTANGLE

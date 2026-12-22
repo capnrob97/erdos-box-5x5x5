@@ -1,0 +1,19 @@
+launched rep0 chunk0 [0,71931) pid=873179
+launched rep0 chunk1 [71931,143862) pid=873180
+launched rep0 chunk2 [143862,215793) pid=873181
+launched rep0 chunk3 [215793,287724) pid=873182
+launched rep0 chunk4 [287724,359655) pid=873183
+launched rep0 chunk5 [359655,431586) pid=873184
+launched rep0 chunk6 [431586,503517) pid=873185
+launched rep0 chunk7 [503517,575448) pid=873186
+launched rep0 chunk8 [575448,647379) pid=873187
+launched rep1 chunk0 [0,78537) pid=873189
+launched rep1 chunk1 [78537,157074) pid=873190
+launched rep1 chunk2 [157074,235611) pid=873191
+launched rep1 chunk3 [235611,314148) pid=873192
+launched rep1 chunk4 [314148,392685) pid=873193
+launched rep1 chunk5 [392685,471222) pid=873194
+launched rep1 chunk6 [471222,549759) pid=873195
+launched rep1 chunk7 [549759,628296) pid=873196
+launched rep1 chunk8 [628296,706833) pid=873197
+ALL_WORKERS_DONE

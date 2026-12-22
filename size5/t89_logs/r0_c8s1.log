@@ -1,0 +1,1319 @@
+triangle gen: target=89 band=[13,19] tmax=45000s cap=0 budgetA_cap=3 active=1 rep=0
+== REP0: E = 3319358 (pc=12, hex=0x32a63e) ==
+pool: raw band masks=16708810  after row/col excess filter (cap=3): 7106565
+anchor prefilter: supersets of E in band: 5811
+anchor pool: supersets of E passing excess filter: 5590
+stage b: qualifying pairs=647376 (raw=15621255 compat+E-exact=647376)
+[l3list] anchor 2538 mask=15902590 list_n=2446 built in 0.00s t=1.0s
+[l3list] anchor 3759 mask=20690622 list_n=5690 built in 0.00s t=1.0s
+[l3list] anchor 3760 mask=20690623 list_n=3360 built in 0.00s t=1.8s
+[l3list] anchor 3770 mask=20692542 list_n=2480 built in 0.00s t=2.3s
+[l3list] anchor 3771 mask=20692543 list_n=1368 built in 0.01s t=4.5s
+[l3list] anchor 3774 mask=20692670 list_n=5200 built in 0.01s t=4.5s
+[l3list] anchor 3775 mask=20692671 list_n=3824 built in 0.00s t=6.4s
+[l3list] anchor 3781 mask=20702782 list_n=948 built in 0.00s t=7.1s
+[l3list] anchor 3783 mask=20702910 list_n=6674 built in 0.00s t=7.1s
+[l3list] anchor 3784 mask=20702911 list_n=4236 built in 0.00s t=7.9s
+[l3list] anchor 3794 mask=20704830 list_n=1225 built in 0.00s t=7.9s
+[l3list] anchor 3795 mask=20704958 list_n=5062 built in 0.00s t=7.9s
+[l3list] anchor 3796 mask=20704959 list_n=3696 built in 0.00s t=9.0s
+[l3list] anchor 3802 mask=20706878 list_n=1736 built in 0.00s t=9.0s
+[l3list] anchor 3803 mask=20706879 list_n=1512 built in 0.00s t=9.5s
+[l3list] anchor 3806 mask=20707006 list_n=5062 built in 0.00s t=9.5s
+[l3list] anchor 3807 mask=20707007 list_n=3696 built in 0.00s t=9.8s
+[l3list] anchor 3813 mask=20708926 list_n=1368 built in 0.00s t=9.8s
+[l3list] anchor 3814 mask=20708927 list_n=1252 built in 0.00s t=9.8s
+[l3list] anchor 3816 mask=20709054 list_n=3824 built in 0.00s t=9.8s
+[l3list] anchor 3818 mask=20883006 list_n=891 built in 0.00s t=10.2s
+[l3list] anchor 3819 mask=20883007 list_n=996 built in 0.00s t=10.2s
+[l3list] anchor 3822 mask=20883134 list_n=5365 built in 0.00s t=10.2s
+[l3list] anchor 3823 mask=20883135 list_n=3000 built in 0.00s t=10.2s
+[l3list] anchor 3834 mask=20885054 list_n=1951 built in 0.00s t=10.2s
+[l3list] anchor 3835 mask=20885055 list_n=1756 built in 0.00s t=10.2s
+[l3list] anchor 3838 mask=20885182 list_n=8660 built in 0.00s t=10.2s
+[l3list] anchor 3839 mask=20885183 list_n=5168 built in 0.00s t=10.9s
+[l3list] anchor 3849 mask=20887102 list_n=1922 built in 0.00s t=10.9s
+[l3list] anchor 3850 mask=20887103 list_n=1516 built in 0.00s t=10.9s
+[l3list] anchor 3853 mask=20887230 list_n=5690 built in 0.00s t=10.9s
+[l3list] anchor 3854 mask=20887231 list_n=3360 built in 0.00s t=10.9s
+[l3list] anchor 3864 mask=20889150 list_n=2952 built in 0.00s t=10.9s
+[l3list] anchor 3865 mask=20889151 list_n=2234 built in 0.00s t=11.7s
+[l3list] anchor 3868 mask=20889278 list_n=9912 built in 0.00s t=11.7s
+[l3list] anchor 3869 mask=20889279 list_n=7198 built in 0.01s t=12.5s
+[l3list] anchor 3875 mask=20899390 list_n=948 built in 0.00s t=13.2s
+[l3list] anchor 3878 mask=20899518 list_n=6674 built in 0.00s t=13.2s
+[l3list] anchor 3879 mask=20899519 list_n=4236 built in 0.00s t=13.2s
+[l3list] anchor 3888 mask=20901438 list_n=1736 built in 0.00s t=13.2s
+[l3list] anchor 3889 mask=20901439 list_n=1512 built in 0.00s t=13.4s
+[l3list] anchor 3892 mask=20901566 list_n=7628 built in 0.00s t=13.4s
+[l3list] anchor 3893 mask=20901567 list_n=5128 built in 0.00s t=14.0s
+[l3list] anchor 3899 mask=20903486 list_n=1460 built in 0.00s t=14.3s
+[l3list] anchor 3900 mask=20903487 list_n=1516 built in 0.00s t=14.3s
+[l3list] anchor 3903 mask=20903614 list_n=5670 built in 0.00s t=14.3s
+[l3list] anchor 3904 mask=20903615 list_n=3704 built in 0.00s t=14.3s
+[l3list] anchor 3910 mask=20905534 list_n=2234 built in 0.00s t=14.3s
+[l3list] anchor 3911 mask=20905535 list_n=2000 built in 0.00s t=14.3s
+[l3list] anchor 3913 mask=20905662 list_n=7198 built in 0.00s t=14.3s
+[l3list] anchor 3915 mask=20948542 list_n=948 built in 0.00s t=14.8s
+[l3list] anchor 3918 mask=20948670 list_n=6674 built in 0.00s t=14.8s
+[l3list] anchor 3919 mask=20948671 list_n=4236 built in 0.00s t=14.8s
+[l3list] anchor 3929 mask=20950590 list_n=1736 built in 0.00s t=14.8s
+[l3list] anchor 3930 mask=20950591 list_n=1512 built in 0.00s t=14.8s
+[l3list] anchor 3933 mask=20950718 list_n=7628 built in 0.00s t=14.8s
+[l3list] anchor 3934 mask=20950719 list_n=5128 built in 0.00s t=15.6s
+[l3list] anchor 3940 mask=20952638 list_n=2968 built in 0.00s t=15.7s
+[l3list] anchor 3941 mask=20952639 list_n=2008 built in 0.01s t=15.7s
+[l3list] anchor 3944 mask=20952766 list_n=7628 built in 0.01s t=15.7s
+[l3list] anchor 3945 mask=20952767 list_n=5128 built in 0.00s t=16.5s
+[l3list] anchor 3951 mask=20954686 list_n=2972 built in 0.00s t=16.5s
+[l3list] anchor 3952 mask=20954687 list_n=2104 built in 0.00s t=16.5s
+[l3list] anchor 3954 mask=20954814 list_n=8688 built in 0.01s t=16.5s
+[l3list] anchor 3956 mask=20964926 list_n=980 built in 0.00s t=17.1s
+[l3list] anchor 3957 mask=20964927 list_n=1008 built in 0.00s t=17.1s
+[l3list] anchor 3960 mask=20965054 list_n=8289 built in 0.00s t=17.1s
+[l3list] anchor 3961 mask=20965055 list_n=6156 built in 0.00s t=17.7s
+[l3list] anchor 3967 mask=20966974 list_n=1368 built in 0.00s t=17.7s
+[l3list] anchor 3968 mask=20966975 list_n=1252 built in 0.00s t=17.7s
+[l3list] anchor 3970 mask=20967102 list_n=7198 built in 0.00s t=17.7s
+[l3list] anchor 3972 mask=20969022 list_n=2234 built in 0.00s t=18.3s
+[l3list] anchor 3973 mask=20969023 list_n=2000 built in 0.00s t=18.3s
+[l3list] anchor 3975 mask=20969150 list_n=7198 built in 0.00s t=18.3s
+[l3list] anchor 3977 mask=20971070 list_n=2104 built in 0.00s t=18.9s
+[l3list] anchor 2539 mask=15902591 list_n=1516 built in 0.00s t=18.9s
+[l3list] anchor 3155 mask=20096574 list_n=3155 built in 0.00s t=18.9s
+[l3list] anchor 3158 mask=20096702 list_n=3531 built in 0.00s t=18.9s
+[l3list] anchor 3169 mask=20098622 list_n=3531 built in 0.00s t=18.9s
+[l3list] anchor 3173 mask=20098750 list_n=2841 built in 0.00s t=18.9s
+[l3list] anchor 3185 mask=20100670 list_n=1728 built in 0.00s t=18.9s
+[l3list] anchor 3189 mask=20100798 list_n=1870 built in 0.00s t=18.9s
+[l3list] anchor 3201 mask=20102718 list_n=1870 built in 0.00s t=18.9s
+[l3list] anchor 3205 mask=20102846 list_n=1951 built in 0.00s t=18.9s
+[l3list] anchor 3217 mask=20112958 list_n=1706 built in 0.00s t=18.9s
+[l3list] anchor 3220 mask=20113086 list_n=4735 built in 0.00s t=18.9s
+[l3list] anchor 3232 mask=20115006 list_n=1858 built in 0.00s t=18.9s
+[l3list] anchor 3236 mask=20115134 list_n=2945 built in 0.00s t=18.9s
+[l3list] anchor 3248 mask=20117054 list_n=891 built in 0.00s t=18.9s
+[l3list] anchor 3252 mask=20117182 list_n=2446 built in 0.00s t=18.9s
+[l3list] anchor 3264 mask=20119102 list_n=948 built in 0.00s t=18.9s
+[l3list] anchor 3267 mask=20119230 list_n=1736 built in 0.00s t=18.9s
+[l3list] anchor 3278 mask=20162110 list_n=3531 built in 0.00s t=18.9s
+[l3list] anchor 3282 mask=20162238 list_n=7600 built in 0.00s t=18.9s
+[l3list] anchor 3294 mask=20164158 list_n=4735 built in 0.00s t=18.9s
+[l3list] anchor 3297 mask=20164286 list_n=7862 built in 0.01s t=18.9s
+[l3list] anchor 3309 mask=20166206 list_n=2841 built in 0.00s t=18.9s
+[l3list] anchor 3313 mask=20166334 list_n=7862 built in 0.01s t=18.9s
+[l3list] anchor 3325 mask=20168254 list_n=2945 built in 0.00s t=18.9s
+[l3list] anchor 3329 mask=20168382 list_n=6480 built in 0.01s t=18.9s
+[l3list] anchor 3340 mask=20178494 list_n=1870 built in 0.00s t=18.9s
+[l3list] anchor 3344 mask=20178622 list_n=7862 built in 0.01s t=19.0s
+[chunk] rep0 pair 100/23299 done triples=347 cubes=0 t=19s
+[l3list] anchor 3356 mask=20180542 list_n=2446 built in 0.00s t=19.0s
+[l3list] anchor 3359 mask=20180670 list_n=6480 built in 0.01s t=19.0s
+[l3list] anchor 3370 mask=20182590 list_n=1951 built in 0.00s t=19.6s
+[l3list] anchor 3374 mask=20182718 list_n=6480 built in 0.00s t=19.6s
+[l3list] anchor 3385 mask=20184638 list_n=1736 built in 0.00s t=19.6s
+[l3list] anchor 3389 mask=20184766 list_n=4754 built in 0.00s t=19.6s
+[l3list] anchor 3396 mask=20358718 list_n=1728 built in 0.00s t=19.6s
+[l3list] anchor 3400 mask=20358846 list_n=2841 built in 0.00s t=19.6s
+[l3list] anchor 3412 mask=20360766 list_n=2841 built in 0.00s t=19.6s
+[l3list] anchor 3416 mask=20360894 list_n=6836 built in 0.00s t=19.6s
+[l3list] anchor 3428 mask=20362814 list_n=1846 built in 0.00s t=19.6s
+[l3list] anchor 3432 mask=20362942 list_n=2936 built in 0.00s t=19.6s
+[l3list] anchor 3444 mask=20364862 list_n=2936 built in 0.00s t=19.6s
+[l3list] anchor 3448 mask=20364990 list_n=8660 built in 0.00s t=19.6s
+[l3list] anchor 3459 mask=20375102 list_n=1870 built in 0.00s t=19.6s
+[l3list] anchor 3463 mask=20375230 list_n=7862 built in 0.00s t=19.6s
+[l3list] anchor 3475 mask=20377150 list_n=2945 built in 0.00s t=19.6s
+[l3list] anchor 3479 mask=20377278 list_n=8660 built in 0.00s t=19.6s
+[l3list] anchor 3490 mask=20379198 list_n=1922 built in 0.00s t=20.2s
+[l3list] anchor 3494 mask=20379326 list_n=5690 built in 0.00s t=20.2s
+[l3list] anchor 3505 mask=20381246 list_n=2968 built in 0.00s t=20.2s
+[l3list] anchor 3509 mask=20381374 list_n=7628 built in 0.00s t=20.2s
+[l3list] anchor 3516 mask=20424254 list_n=1870 built in 0.00s t=20.2s
+[l3list] anchor 3520 mask=20424382 list_n=7862 built in 0.01s t=20.2s
+[l3list] anchor 3532 mask=20426302 list_n=2945 built in 0.00s t=20.2s
+[l3list] anchor 3536 mask=20426430 list_n=8660 built in 0.01s t=20.2s
+[l3list] anchor 3547 mask=20428350 list_n=2936 built in 0.00s t=20.6s
+[l3list] anchor 3551 mask=20428478 list_n=8660 built in 0.00s t=20.6s
+[l3list] anchor 3562 mask=20430398 list_n=3496 built in 0.00s t=20.6s
+[l3list] anchor 3566 mask=20430526 list_n=9876 built in 0.00s t=20.6s
+[l3list] anchor 3573 mask=20440638 list_n=1930 built in 0.00s t=20.6s
+[l3list] anchor 3577 mask=20440766 list_n=11964 built in 0.00s t=20.6s
+[l3list] anchor 3588 mask=20442686 list_n=2480 built in 0.00s t=21.4s
+[l3list] anchor 3592 mask=20442814 list_n=9912 built in 0.01s t=21.4s
+[l3list] anchor 3599 mask=20444734 list_n=2952 built in 0.00s t=23.3s
+[l3list] anchor 3603 mask=20444862 list_n=9912 built in 0.00s t=23.3s
+[l3list] anchor 3610 mask=20446782 list_n=2972 built in 0.00s t=24.0s
+[l3list] anchor 3613 mask=20446910 list_n=8688 built in 0.01s t=24.1s
+[l3list] anchor 3615 mask=20620862 list_n=1706 built in 0.00s t=24.1s
+[l3list] anchor 3618 mask=20620990 list_n=3728 built in 0.00s t=24.1s
+[l3list] anchor 3630 mask=20622910 list_n=1870 built in 0.00s t=24.1s
+[l3list] anchor 3634 mask=20623038 list_n=2936 built in 0.00s t=24.1s
+[l3list] anchor 3646 mask=20624958 list_n=1870 built in 0.00s t=24.1s
+[l3list] anchor 3650 mask=20625086 list_n=2916 built in 0.00s t=24.1s
+[l3list] anchor 3662 mask=20627006 list_n=1930 built in 0.00s t=24.1s
+[l3list] anchor 3666 mask=20627134 list_n=2952 built in 0.00s t=24.1s
+[l3list] anchor 3678 mask=20637374 list_n=4870 built in 0.00s t=24.5s
+[l3list] anchor 3688 mask=20639294 list_n=948 built in 0.00s t=24.5s
+[l3list] anchor 3690 mask=20639422 list_n=2968 built in 0.00s t=24.5s
+[l3list] anchor 3701 mask=20641342 list_n=948 built in 0.00s t=24.5s
+[l3list] anchor 3704 mask=20641470 list_n=2966 built in 0.00s t=24.5s
+[l3list] anchor 3714 mask=20643390 list_n=980 built in 0.00s t=24.5s
+[l3list] anchor 3718 mask=20643518 list_n=2234 built in 0.00s t=24.5s
+[l3list] anchor 3725 mask=20686398 list_n=1858 built in 0.00s t=24.5s
+[l3list] anchor 3729 mask=20686526 list_n=5352 built in 0.00s t=24.5s
+[l3list] anchor 3741 mask=20688446 list_n=2446 built in 0.00s t=24.5s
+[l3list] anchor 3744 mask=20688574 list_n=5690 built in 0.01s t=24.5s
+[l3list] anchor 3755 mask=20690494 list_n=2945 built in 0.00s t=25.2s
+[chunk] rep0 pair 200/23299 done triples=483 cubes=0 t=27s
+[l3list] anchor 2540 mask=15902654 list_n=436 built in 0.00s t=27.4s
+[l3list] anchor 3156 mask=20096638 list_n=3456 built in 0.00s t=27.4s
+[l3list] anchor 3157 mask=20096639 list_n=1922 built in 0.00s t=27.4s
+[l3list] anchor 3170 mask=20098623 list_n=1922 built in 0.00s t=27.4s
+[l3list] anchor 3171 mask=20098686 list_n=3728 built in 0.00s t=27.4s
+[l3list] anchor 3172 mask=20098687 list_n=1986 built in 0.00s t=27.4s
+[l3list] anchor 3186 mask=20100671 list_n=961 built in 0.00s t=27.4s
+[l3list] anchor 3187 mask=20100734 list_n=1846 built in 0.00s t=27.4s
+[l3list] anchor 3188 mask=20100735 list_n=998 built in 0.00s t=27.4s
+[l3list] anchor 3202 mask=20102719 list_n=996 built in 0.00s t=27.4s
+[l3list] anchor 3203 mask=20102782 list_n=1922 built in 0.00s t=27.4s
+[l3list] anchor 3204 mask=20102783 list_n=1516 built in 0.00s t=27.4s
+[l3list] anchor 3218 mask=20113022 list_n=3728 built in 0.00s t=27.4s
+[l3list] anchor 3219 mask=20113023 list_n=1986 built in 0.00s t=27.4s
+[l3list] anchor 3233 mask=20115007 list_n=996 built in 0.00s t=27.4s
+[l3list] anchor 3234 mask=20115070 list_n=2904 built in 0.00s t=27.4s
+[l3list] anchor 3235 mask=20115071 list_n=1516 built in 0.00s t=27.4s
+[l3list] anchor 3249 mask=20117055 list_n=996 built in 0.00s t=27.4s
+[l3list] anchor 3250 mask=20117118 list_n=1922 built in 0.00s t=27.4s
+[l3list] anchor 3251 mask=20117119 list_n=1516 built in 0.00s t=27.4s
+[l3list] anchor 3265 mask=20119166 list_n=1460 built in 0.00s t=27.4s
+[l3list] anchor 3266 mask=20119167 list_n=1516 built in 0.00s t=27.4s
+[l3list] anchor 3279 mask=20162111 list_n=1922 built in 0.00s t=27.4s
+[l3list] anchor 3280 mask=20162174 list_n=3728 built in 0.00s t=27.4s
+[l3list] anchor 3281 mask=20162175 list_n=1986 built in 0.00s t=27.4s
+[l3list] anchor 3295 mask=20164159 list_n=2475 built in 0.00s t=27.4s
+[l3list] anchor 3296 mask=20164222 list_n=4870 built in 0.00s t=27.4s
+[l3list] anchor 3310 mask=20166207 list_n=1493 built in 0.00s t=27.4s
+[l3list] anchor 3311 mask=20166270 list_n=2936 built in 0.00s t=27.4s
+[l3list] anchor 3312 mask=20166271 list_n=1514 built in 0.00s t=27.4s
+[l3list] anchor 3326 mask=20168255 list_n=1506 built in 0.00s t=27.4s
+[l3list] anchor 3327 mask=20168318 list_n=2968 built in 0.00s t=27.4s
+[l3list] anchor 3328 mask=20168319 list_n=2008 built in 0.00s t=27.4s
+[l3list] anchor 3341 mask=20178495 list_n=996 built in 0.00s t=27.4s
+[l3list] anchor 3342 mask=20178558 list_n=2916 built in 0.00s t=27.4s
+[l3list] anchor 3343 mask=20178559 list_n=1514 built in 0.00s t=27.4s
+[l3list] anchor 3357 mask=20180543 list_n=1516 built in 0.00s t=27.4s
+[l3list] anchor 3358 mask=20180606 list_n=2966 built in 0.00s t=27.4s
+[l3list] anchor 3371 mask=20182591 list_n=1756 built in 0.00s t=27.4s
+[l3list] anchor 3372 mask=20182654 list_n=2952 built in 0.00s t=27.4s
+[l3list] anchor 3373 mask=20182655 list_n=2234 built in 0.00s t=27.4s
+[l3list] anchor 3386 mask=20184639 list_n=1512 built in 0.00s t=27.4s
+[l3list] anchor 3387 mask=20184702 list_n=2234 built in 0.00s t=27.4s
+[l3list] anchor 3388 mask=20184703 list_n=2000 built in 0.01s t=27.4s
+[l3list] anchor 3397 mask=20358719 list_n=961 built in 0.00s t=27.4s
+[l3list] anchor 3398 mask=20358782 list_n=1846 built in 0.00s t=27.4s
+[l3list] anchor 3399 mask=20358783 list_n=998 built in 0.00s t=27.4s
+[l3list] anchor 3413 mask=20360767 list_n=1493 built in 0.00s t=27.4s
+[l3list] anchor 3414 mask=20360830 list_n=2936 built in 0.00s t=27.4s
+[l3list] anchor 3415 mask=20360831 list_n=1514 built in 0.00s t=27.4s
+[l3list] anchor 3429 mask=20362815 list_n=998 built in 0.00s t=27.4s
+[l3list] anchor 3430 mask=20362878 list_n=1936 built in 0.00s t=27.4s
+[l3list] anchor 3431 mask=20362879 list_n=1016 built in 0.00s t=27.4s
+[l3list] anchor 3445 mask=20364863 list_n=1514 built in 0.00s t=27.4s
+[l3list] anchor 3446 mask=20364926 list_n=2976 built in 0.00s t=27.4s
+[l3list] anchor 3447 mask=20364927 list_n=2024 built in 0.00s t=27.5s
+[l3list] anchor 3460 mask=20375103 list_n=996 built in 0.00s t=27.5s
+[l3list] anchor 3461 mask=20375166 list_n=2936 built in 0.00s t=27.5s
+[l3list] anchor 3462 mask=20375167 list_n=1514 built in 0.00s t=27.5s
+[l3list] anchor 3476 mask=20377151 list_n=1506 built in 0.00s t=27.5s
+[l3list] anchor 3477 mask=20377214 list_n=3496 built in 0.00s t=27.5s
+[l3list] anchor 3478 mask=20377215 list_n=1764 built in 0.00s t=27.5s
+[l3list] anchor 3491 mask=20379199 list_n=1516 built in 0.00s t=27.5s
+[l3list] anchor 3492 mask=20379262 list_n=2976 built in 0.00s t=27.5s
+[l3list] anchor 3493 mask=20379263 list_n=2024 built in 0.00s t=27.5s
+[l3list] anchor 3506 mask=20381247 list_n=2008 built in 0.00s t=27.5s
+[l3list] anchor 3507 mask=20381310 list_n=3484 built in 0.00s t=27.5s
+[l3list] anchor 3508 mask=20381311 list_n=2504 built in 0.00s t=27.5s
+[l3list] anchor 3517 mask=20424255 list_n=996 built in 0.00s t=27.5s
+[l3list] anchor 3518 mask=20424318 list_n=1922 built in 0.00s t=27.5s
+[l3list] anchor 3519 mask=20424319 list_n=1516 built in 0.00s t=27.5s
+[l3list] anchor 3533 mask=20426303 list_n=1506 built in 0.00s t=27.5s
+[l3list] anchor 3534 mask=20426366 list_n=2968 built in 0.00s t=27.5s
+[l3list] anchor 3535 mask=20426367 list_n=2008 built in 0.00s t=27.5s
+[chunk] rep0 pair 300/23299 done triples=483 cubes=0 t=27s
+[l3list] anchor 3548 mask=20428351 list_n=1514 built in 0.00s t=27.5s
+[l3list] anchor 3549 mask=20428414 list_n=2976 built in 0.00s t=27.5s
+[l3list] anchor 3550 mask=20428415 list_n=2024 built in 0.00s t=27.5s
+[l3list] anchor 3563 mask=20430399 list_n=1764 built in 0.00s t=27.5s
+[l3list] anchor 3564 mask=20430462 list_n=3484 built in 0.00s t=27.5s
+[l3list] anchor 3565 mask=20430463 list_n=2504 built in 0.00s t=27.5s
+[l3list] anchor 3574 mask=20440639 list_n=980 built in 0.00s t=27.5s
+[l3list] anchor 3575 mask=20440702 list_n=2952 built in 0.00s t=27.5s
+[l3list] anchor 3576 mask=20440703 list_n=2234 built in 0.00s t=27.5s
+[l3list] anchor 3589 mask=20442687 list_n=1368 built in 0.00s t=27.5s
+[l3list] anchor 3590 mask=20442750 list_n=2972 built in 0.00s t=27.5s
+[l3list] anchor 3591 mask=20442751 list_n=2104 built in 0.00s t=27.5s
+[l3list] anchor 3600 mask=20444735 list_n=2234 built in 0.00s t=27.5s
+[l3list] anchor 3601 mask=20444798 list_n=4440 built in 0.00s t=27.5s
+[l3list] anchor 3602 mask=20444799 list_n=3700 built in 0.01s t=27.5s
+[l3list] anchor 3611 mask=20446783 list_n=2104 built in 0.00s t=27.5s
+[l3list] anchor 3612 mask=20446846 list_n=3700 built in 0.00s t=27.5s
+[l3list] anchor 3616 mask=20620926 list_n=3728 built in 0.00s t=27.5s
+[l3list] anchor 3617 mask=20620927 list_n=1986 built in 0.00s t=27.5s
+[l3list] anchor 3631 mask=20622911 list_n=996 built in 0.00s t=27.5s
+[l3list] anchor 3632 mask=20622974 list_n=2916 built in 0.00s t=27.5s
+[l3list] anchor 3633 mask=20622975 list_n=1514 built in 0.00s t=27.5s
+[l3list] anchor 3647 mask=20624959 list_n=996 built in 0.00s t=27.5s
+[l3list] anchor 3648 mask=20625022 list_n=2936 built in 0.00s t=27.5s
+[l3list] anchor 3649 mask=20625023 list_n=1514 built in 0.00s t=27.5s
+[l3list] anchor 3663 mask=20627007 list_n=980 built in 0.00s t=27.5s
+[l3list] anchor 3664 mask=20627070 list_n=2952 built in 0.00s t=27.5s
+[l3list] anchor 3665 mask=20627071 list_n=2234 built in 0.00s t=27.5s
+[l3list] anchor 3677 mask=20637310 list_n=4870 built in 0.00s t=27.5s
+[l3list] anchor 3689 mask=20639358 list_n=2966 built in 0.00s t=27.5s
+[l3list] anchor 3702 mask=20641406 list_n=2968 built in 0.00s t=27.5s
+[l3list] anchor 3703 mask=20641407 list_n=2008 built in 0.00s t=27.5s
+[l3list] anchor 3715 mask=20643391 list_n=1008 built in 0.00s t=27.5s
+[l3list] anchor 3716 mask=20643454 list_n=2234 built in 0.00s t=27.5s
+[l3list] anchor 3717 mask=20643455 list_n=2000 built in 0.00s t=27.5s
+[l3list] anchor 3726 mask=20686399 list_n=996 built in 0.00s t=27.6s
+[l3list] anchor 3727 mask=20686462 list_n=2904 built in 0.00s t=27.6s
+[l3list] anchor 3728 mask=20686463 list_n=1516 built in 0.00s t=27.6s
+[l3list] anchor 3742 mask=20688447 list_n=1516 built in 0.00s t=27.6s
+[l3list] anchor 3743 mask=20688510 list_n=2966 built in 0.00s t=27.6s
+[l3list] anchor 3756 mask=20690495 list_n=1506 built in 0.00s t=27.6s
+[l3list] anchor 3757 mask=20690558 list_n=3496 built in 0.00s t=27.6s
+[l3list] anchor 3758 mask=20690559 list_n=1764 built in 0.00s t=27.6s
+[l3list] anchor 3772 mask=20692606 list_n=2972 built in 0.00s t=27.6s
+[l3list] anchor 3773 mask=20692607 list_n=2104 built in 0.00s t=27.6s
+[l3list] anchor 3782 mask=20702846 list_n=2966 built in 0.00s t=27.6s
+[l3list] anchor 3804 mask=20706942 list_n=2972 built in 0.00s t=27.6s
+[l3list] anchor 3805 mask=20706943 list_n=2104 built in 0.00s t=27.6s
+[l3list] anchor 3815 mask=20708990 list_n=2104 built in 0.00s t=27.6s
+[l3list] anchor 3820 mask=20883070 list_n=1922 built in 0.00s t=27.6s
+[l3list] anchor 3821 mask=20883071 list_n=1516 built in 0.00s t=27.6s
+[l3list] anchor 3836 mask=20885118 list_n=2952 built in 0.00s t=27.6s
+[l3list] anchor 3837 mask=20885119 list_n=2234 built in 0.00s t=27.6s
+[l3list] anchor 3851 mask=20887166 list_n=2976 built in 0.00s t=27.6s
+[l3list] anchor 3852 mask=20887167 list_n=2024 built in 0.00s t=27.6s
+[l3list] anchor 3866 mask=20889214 list_n=4440 built in 0.00s t=27.6s
+[l3list] anchor 3867 mask=20889215 list_n=3700 built in 0.00s t=27.6s
+[l3list] anchor 3876 mask=20899454 list_n=2968 built in 0.00s t=27.6s
+[l3list] anchor 3877 mask=20899455 list_n=2008 built in 0.00s t=27.6s
+[l3list] anchor 3890 mask=20901502 list_n=2972 built in 0.00s t=27.6s
+[l3list] anchor 3891 mask=20901503 list_n=2104 built in 0.00s t=27.6s
+[l3list] anchor 3901 mask=20903550 list_n=3484 built in 0.00s t=27.6s
+[l3list] anchor 3902 mask=20903551 list_n=2504 built in 0.00s t=27.6s
+[chunk] rep0 pair 400/23299 done triples=483 cubes=0 t=28s
+[l3list] anchor 3912 mask=20905598 list_n=3700 built in 0.00s t=27.6s
+[l3list] anchor 3916 mask=20948606 list_n=1460 built in 0.00s t=27.6s
+[l3list] anchor 3917 mask=20948607 list_n=1516 built in 0.00s t=27.6s
+[l3list] anchor 3931 mask=20950654 list_n=2234 built in 0.00s t=27.6s
+[l3list] anchor 3932 mask=20950655 list_n=2000 built in 0.00s t=27.6s
+[l3list] anchor 3942 mask=20952702 list_n=3484 built in 0.00s t=27.6s
+[l3list] anchor 3943 mask=20952703 list_n=2504 built in 0.00s t=27.6s
+[l3list] anchor 3953 mask=20954750 list_n=3700 built in 0.00s t=27.6s
+[l3list] anchor 3958 mask=20964990 list_n=2234 built in 0.00s t=27.7s
+[l3list] anchor 3959 mask=20964991 list_n=2000 built in 0.00s t=27.7s
+[l3list] anchor 3969 mask=20967038 list_n=2104 built in 0.00s t=27.7s
+[l3list] anchor 3974 mask=20969086 list_n=3700 built in 0.00s t=27.7s
+[l3list] anchor 2541 mask=15902655 list_n=1264 built in 0.00s t=27.7s
+[chunk] rep0 pair 500/23299 done triples=483 cubes=0 t=28s
+[l3list] anchor 2542 mask=15902718 list_n=1225 built in 0.00s t=27.8s
+[chunk] rep0 pair 600/23299 done triples=483 cubes=0 t=28s
+[l3list] anchor 2543 mask=15904318 list_n=3728 built in 0.00s t=27.8s
+[l3list] anchor 3159 mask=20096703 list_n=1922 built in 0.00s t=27.8s
+[l3list] anchor 3160 mask=20096766 list_n=3728 built in 0.01s t=27.8s
+[l3list] anchor 3161 mask=20096767 list_n=1986 built in 0.00s t=27.8s
+[l3list] anchor 3162 mask=20096830 list_n=3531 built in 0.00s t=27.8s
+[l3list] anchor 3163 mask=20096831 list_n=1922 built in 0.00s t=27.8s
+[l3list] anchor 3164 mask=20096894 list_n=3728 built in 0.00s t=27.8s
+[l3list] anchor 3165 mask=20096895 list_n=1986 built in 0.00s t=27.8s
+[l3list] anchor 3166 mask=20096958 list_n=4735 built in 0.00s t=27.8s
+[l3list] anchor 3167 mask=20096959 list_n=2475 built in 0.00s t=27.8s
+[l3list] anchor 3168 mask=20097022 list_n=4870 built in 0.00s t=27.8s
+[l3list] anchor 3190 mask=20100799 list_n=996 built in 0.00s t=27.8s
+[l3list] anchor 3191 mask=20100862 list_n=1922 built in 0.00s t=27.8s
+[l3list] anchor 3192 mask=20100863 list_n=1516 built in 0.00s t=27.8s
+[l3list] anchor 3193 mask=20100926 list_n=2841 built in 0.00s t=27.8s
+[l3list] anchor 3194 mask=20100927 list_n=1493 built in 0.00s t=27.8s
+[l3list] anchor 3195 mask=20100990 list_n=2936 built in 0.00s t=27.8s
+[l3list] anchor 3196 mask=20100991 list_n=1514 built in 0.00s t=27.8s
+[l3list] anchor 3197 mask=20101054 list_n=2945 built in 0.00s t=27.9s
+[l3list] anchor 3198 mask=20101055 list_n=1506 built in 0.00s t=27.9s
+[l3list] anchor 3199 mask=20101118 list_n=2968 built in 0.00s t=27.9s
+[l3list] anchor 3200 mask=20101119 list_n=2008 built in 0.00s t=27.9s
+[chunk] rep0 pair 700/23299 done triples=483 cubes=0 t=28s
+[l3list] anchor 3221 mask=20113087 list_n=2475 built in 0.00s t=27.9s
+[l3list] anchor 3222 mask=20113150 list_n=5365 built in 0.00s t=27.9s
+[l3list] anchor 3223 mask=20113151 list_n=3000 built in 0.00s t=27.9s
+[l3list] anchor 3224 mask=20113214 list_n=3728 built in 0.00s t=27.9s
+[l3list] anchor 3225 mask=20113215 list_n=1986 built in 0.00s t=27.9s
+[l3list] anchor 3226 mask=20113278 list_n=5352 built in 0.00s t=27.9s
+[l3list] anchor 3227 mask=20113279 list_n=2764 built in 0.00s t=27.9s
+[l3list] anchor 3228 mask=20113342 list_n=5365 built in 0.00s t=27.9s
+[l3list] anchor 3229 mask=20113343 list_n=3000 built in 0.00s t=27.9s
+[l3list] anchor 3230 mask=20113406 list_n=6674 built in 0.00s t=27.9s
+[l3list] anchor 3231 mask=20113407 list_n=4236 built in 0.00s t=27.9s
+[l3list] anchor 3253 mask=20117183 list_n=1516 built in 0.00s t=27.9s
+[l3list] anchor 3254 mask=20117246 list_n=2956 built in 0.00s t=27.9s
+[l3list] anchor 3255 mask=20117247 list_n=2508 built in 0.00s t=27.9s
+[l3list] anchor 3256 mask=20117310 list_n=5365 built in 0.00s t=27.9s
+[l3list] anchor 3257 mask=20117311 list_n=3000 built in 0.00s t=27.9s
+[l3list] anchor 3258 mask=20117374 list_n=5690 built in 0.00s t=27.9s
+[l3list] anchor 3259 mask=20117375 list_n=3360 built in 0.00s t=27.9s
+[l3list] anchor 3260 mask=20117438 list_n=4456 built in 0.00s t=27.9s
+[l3list] anchor 3261 mask=20117439 list_n=2500 built in 0.00s t=27.9s
+[l3list] anchor 3262 mask=20117502 list_n=5062 built in 0.00s t=27.9s
+[l3list] anchor 3263 mask=20117503 list_n=3696 built in 0.00s t=27.9s
+[l3list] anchor 3283 mask=20162239 list_n=3980 built in 0.00s t=27.9s
+[l3list] anchor 3284 mask=20162302 list_n=5352 built in 0.00s t=27.9s
+[l3list] anchor 3285 mask=20162303 list_n=2764 built in 0.00s t=27.9s
+[l3list] anchor 3286 mask=20162366 list_n=2841 built in 0.00s t=27.9s
+[l3list] anchor 3287 mask=20162367 list_n=1493 built in 0.00s t=27.9s
+[l3list] anchor 3288 mask=20162430 list_n=5365 built in 0.00s t=27.9s
+[l3list] anchor 3289 mask=20162431 list_n=3000 built in 0.00s t=27.9s
+[l3list] anchor 3290 mask=20162494 list_n=7862 built in 0.00s t=27.9s
+[l3list] anchor 3291 mask=20162495 list_n=4486 built in 0.00s t=27.9s
+[l3list] anchor 3292 mask=20162558 list_n=6674 built in 0.00s t=27.9s
+[l3list] anchor 3293 mask=20162559 list_n=4236 built in 0.01s t=27.9s
+[l3list] anchor 3314 mask=20166335 list_n=4486 built in 0.00s t=27.9s
+[l3list] anchor 3315 mask=20166398 list_n=5690 built in 0.00s t=27.9s
+[l3list] anchor 3316 mask=20166399 list_n=3360 built in 0.00s t=28.3s
+[l3list] anchor 3317 mask=20166462 list_n=6836 built in 0.00s t=28.3s
+[l3list] anchor 3318 mask=20166463 list_n=3436 built in 0.00s t=28.3s
+[l3list] anchor 3319 mask=20166526 list_n=8660 built in 0.00s t=28.3s
+[l3list] anchor 3320 mask=20166527 list_n=5168 built in 0.00s t=28.8s
+[l3list] anchor 3321 mask=20166590 list_n=8660 built in 0.00s t=28.8s
+[l3list] anchor 3322 mask=20166591 list_n=5168 built in 0.01s t=29.2s
+[l3list] anchor 3323 mask=20166654 list_n=7628 built in 0.01s t=29.2s
+[l3list] anchor 3324 mask=20166655 list_n=5128 built in 0.01s t=29.2s
+[l3list] anchor 3345 mask=20178623 list_n=4486 built in 0.00s t=29.2s
+[l3list] anchor 3346 mask=20178686 list_n=5690 built in 0.00s t=29.2s
+[l3list] anchor 3347 mask=20178687 list_n=3360 built in 0.01s t=29.7s
+[l3list] anchor 3348 mask=20178750 list_n=2936 built in 0.00s t=29.7s
+[l3list] anchor 3349 mask=20178751 list_n=1514 built in 0.00s t=29.7s
+[l3list] anchor 3350 mask=20178814 list_n=5690 built in 0.00s t=29.8s
+[l3list] anchor 3351 mask=20178815 list_n=3360 built in 0.01s t=30.7s
+[l3list] anchor 3352 mask=20178878 list_n=8660 built in 0.01s t=30.7s
+[l3list] anchor 3353 mask=20178879 list_n=5168 built in 0.01s t=31.4s
+[l3list] anchor 3354 mask=20178942 list_n=7628 built in 0.01s t=31.4s
+[l3list] anchor 3355 mask=20178943 list_n=5128 built in 0.01s t=31.4s
+[l3list] anchor 3375 mask=20182719 list_n=4484 built in 0.00s t=32.3s
+[l3list] anchor 3376 mask=20182782 list_n=5200 built in 0.00s t=32.3s
+[l3list] anchor 3377 mask=20182783 list_n=3824 built in 0.01s t=32.6s
+[l3list] anchor 3378 mask=20182846 list_n=8660 built in 0.01s t=32.6s
+[l3list] anchor 3379 mask=20182847 list_n=5168 built in 0.01s t=33.1s
+[l3list] anchor 3380 mask=20182910 list_n=9912 built in 0.01s t=33.1s
+[l3list] anchor 3381 mask=20182911 list_n=7198 built in 0.02s t=33.8s
+[l3list] anchor 3382 mask=20182974 list_n=9876 built in 0.02s t=33.8s
+[l3list] anchor 3383 mask=20182975 list_n=6316 built in 0.01s t=34.7s
+[l3list] anchor 3384 mask=20183038 list_n=8688 built in 0.01s t=34.7s
+[l3list] anchor 3401 mask=20358847 list_n=1493 built in 0.00s t=34.7s
+[l3list] anchor 3402 mask=20358910 list_n=2936 built in 0.00s t=34.7s
+[l3list] anchor 3403 mask=20358911 list_n=1514 built in 0.00s t=34.7s
+[l3list] anchor 3404 mask=20358974 list_n=1870 built in 0.00s t=34.7s
+[chunk] rep0 pair 800/23299 done triples=1561 cubes=0 t=35s
+[l3list] anchor 3405 mask=20358975 list_n=996 built in 0.00s t=34.7s
+[l3list] anchor 3406 mask=20359038 list_n=1922 built in 0.00s t=34.7s
+[l3list] anchor 3407 mask=20359039 list_n=1516 built in 0.00s t=34.7s
+[l3list] anchor 3408 mask=20359102 list_n=2945 built in 0.00s t=34.7s
+[l3list] anchor 3409 mask=20359103 list_n=1506 built in 0.00s t=34.7s
+[l3list] anchor 3410 mask=20359166 list_n=2968 built in 0.00s t=34.7s
+[l3list] anchor 3411 mask=20359167 list_n=2008 built in 0.00s t=34.7s
+[l3list] anchor 3433 mask=20362943 list_n=1514 built in 0.00s t=34.7s
+[l3list] anchor 3434 mask=20363006 list_n=2976 built in 0.00s t=34.7s
+[l3list] anchor 3435 mask=20363007 list_n=2024 built in 0.00s t=34.7s
+[l3list] anchor 3436 mask=20363070 list_n=2936 built in 0.00s t=34.7s
+[l3list] anchor 3437 mask=20363071 list_n=1514 built in 0.00s t=34.8s
+[l3list] anchor 3438 mask=20363134 list_n=2976 built in 0.00s t=34.8s
+[l3list] anchor 3439 mask=20363135 list_n=2024 built in 0.01s t=34.8s
+[l3list] anchor 3440 mask=20363198 list_n=3496 built in 0.00s t=34.8s
+[l3list] anchor 3441 mask=20363199 list_n=1764 built in 0.00s t=34.8s
+[l3list] anchor 3442 mask=20363262 list_n=3484 built in 0.00s t=34.8s
+[l3list] anchor 3443 mask=20363263 list_n=2504 built in 0.00s t=34.8s
+[l3list] anchor 3464 mask=20375231 list_n=4486 built in 0.00s t=34.8s
+[l3list] anchor 3465 mask=20375294 list_n=8660 built in 0.01s t=34.8s
+[l3list] anchor 3466 mask=20375295 list_n=5168 built in 0.01s t=34.8s
+[l3list] anchor 3467 mask=20375358 list_n=2916 built in 0.00s t=34.8s
+[l3list] anchor 3468 mask=20375359 list_n=1514 built in 0.00s t=34.8s
+[l3list] anchor 3469 mask=20375422 list_n=5690 built in 0.00s t=34.8s
+[l3list] anchor 3470 mask=20375423 list_n=3360 built in 0.00s t=34.8s
+[l3list] anchor 3471 mask=20375486 list_n=5690 built in 0.01s t=34.8s
+[l3list] anchor 3472 mask=20375487 list_n=3360 built in 0.00s t=34.8s
+[l3list] anchor 3473 mask=20375550 list_n=7628 built in 0.01s t=34.8s
+[l3list] anchor 3474 mask=20375551 list_n=5128 built in 0.01s t=34.8s
+[l3list] anchor 3495 mask=20379327 list_n=3360 built in 0.00s t=34.9s
+[l3list] anchor 3496 mask=20379390 list_n=7476 built in 0.01s t=34.9s
+[l3list] anchor 3497 mask=20379391 list_n=5041 built in 0.01s t=34.9s
+[l3list] anchor 3498 mask=20379454 list_n=5690 built in 0.01s t=34.9s
+[l3list] anchor 3499 mask=20379455 list_n=3360 built in 0.00s t=34.9s
+[l3list] anchor 3500 mask=20379518 list_n=7476 built in 0.01s t=34.9s
+[l3list] anchor 3501 mask=20379519 list_n=5041 built in 0.01s t=34.9s
+[l3list] anchor 3502 mask=20379582 list_n=5940 built in 0.01s t=34.9s
+[l3list] anchor 3503 mask=20379583 list_n=3456 built in 0.00s t=34.9s
+[l3list] anchor 3504 mask=20379646 list_n=7868 built in 0.01s t=34.9s
+[l3list] anchor 3521 mask=20424383 list_n=4486 built in 0.00s t=34.9s
+[l3list] anchor 3522 mask=20424446 list_n=5690 built in 0.01s t=34.9s
+[l3list] anchor 3523 mask=20424447 list_n=3360 built in 0.00s t=34.9s
+[l3list] anchor 3524 mask=20424510 list_n=1951 built in 0.01s t=34.9s
+[l3list] anchor 3525 mask=20424511 list_n=1756 built in 0.00s t=34.9s
+[l3list] anchor 3526 mask=20424574 list_n=2956 built in 0.00s t=34.9s
+[l3list] anchor 3527 mask=20424575 list_n=2508 built in 0.01s t=35.0s
+[l3list] anchor 3528 mask=20424638 list_n=6480 built in 0.00s t=35.0s
+[l3list] anchor 3529 mask=20424639 list_n=4484 built in 0.00s t=35.0s
+[l3list] anchor 3530 mask=20424702 list_n=5062 built in 0.00s t=35.0s
+[l3list] anchor 3531 mask=20424703 list_n=3696 built in 0.01s t=35.0s
+[l3list] anchor 3552 mask=20428479 list_n=5168 built in 0.00s t=36.9s
+[l3list] anchor 3553 mask=20428542 list_n=7476 built in 0.00s t=37.2s
+[l3list] anchor 3554 mask=20428543 list_n=5041 built in 0.00s t=37.5s
+[l3list] anchor 3555 mask=20428606 list_n=8660 built in 0.01s t=37.8s
+[l3list] anchor 3556 mask=20428607 list_n=5168 built in 0.00s t=38.1s
+[l3list] anchor 3557 mask=20428670 list_n=7476 built in 0.00s t=38.1s
+[l3list] anchor 3558 mask=20428671 list_n=5041 built in 0.01s t=38.6s
+[l3list] anchor 3559 mask=20428734 list_n=9876 built in 0.01s t=38.7s
+[l3list] anchor 3560 mask=20428735 list_n=6316 built in 0.02s t=39.4s
+[l3list] anchor 3561 mask=20428798 list_n=7868 built in 0.02s t=39.5s
+[l3list] anchor 3578 mask=20440767 list_n=8289 built in 0.01s t=40.5s
+[l3list] anchor 3579 mask=20440830 list_n=9912 built in 0.01s t=40.8s
+[l3list] anchor 3580 mask=20440831 list_n=7198 built in 0.00s t=41.1s
+[l3list] anchor 3581 mask=20440894 list_n=2952 built in 0.00s t=41.4s
+[l3list] anchor 3582 mask=20440895 list_n=2234 built in 0.00s t=41.4s
+[l3list] anchor 3583 mask=20440958 list_n=5200 built in 0.00s t=41.4s
+[l3list] anchor 3584 mask=20440959 list_n=3824 built in 0.00s t=41.4s
+[l3list] anchor 3585 mask=20441022 list_n=9912 built in 0.00s t=41.4s
+[l3list] anchor 3586 mask=20441023 list_n=7198 built in 0.01s t=41.7s
+[l3list] anchor 3587 mask=20441086 list_n=8688 built in 0.01s t=42.2s
+[chunk] rep0 pair 900/23299 done triples=2173 cubes=0 t=42s
+[l3list] anchor 3604 mask=20444863 list_n=7198 built in 0.01s t=45.1s
+[l3list] anchor 3605 mask=20444926 list_n=9918 built in 0.01s t=46.0s
+[l3list] anchor 3606 mask=20444990 list_n=9912 built in 0.01s t=46.8s
+[l3list] anchor 3607 mask=20444991 list_n=7198 built in 0.01s t=47.6s
+[l3list] anchor 3608 mask=20445054 list_n=9918 built in 0.02s t=48.3s
+[l3list] anchor 3609 mask=20445118 list_n=11744 built in 0.01s t=49.1s
+[l3list] anchor 3619 mask=20620991 list_n=1986 built in 0.00s t=49.6s
+[l3list] anchor 3620 mask=20621054 list_n=5352 built in 0.00s t=49.6s
+[l3list] anchor 3621 mask=20621055 list_n=2764 built in 0.00s t=49.6s
+[l3list] anchor 3622 mask=20621118 list_n=4735 built in 0.00s t=49.6s
+[l3list] anchor 3623 mask=20621119 list_n=2475 built in 0.00s t=49.6s
+[l3list] anchor 3624 mask=20621182 list_n=5365 built in 0.00s t=49.6s
+[l3list] anchor 3625 mask=20621183 list_n=3000 built in 0.00s t=49.6s
+[l3list] anchor 3626 mask=20621246 list_n=5365 built in 0.00s t=49.7s
+[l3list] anchor 3627 mask=20621247 list_n=3000 built in 0.00s t=49.7s
+[l3list] anchor 3628 mask=20621310 list_n=6674 built in 0.00s t=49.7s
+[l3list] anchor 3629 mask=20621311 list_n=4236 built in 0.00s t=49.7s
+[l3list] anchor 3651 mask=20625087 list_n=1514 built in 0.00s t=49.7s
+[l3list] anchor 3652 mask=20625150 list_n=5690 built in 0.00s t=49.7s
+[l3list] anchor 3653 mask=20625151 list_n=3360 built in 0.00s t=49.7s
+[l3list] anchor 3654 mask=20625214 list_n=7862 built in 0.00s t=49.7s
+[l3list] anchor 3655 mask=20625215 list_n=4486 built in 0.00s t=49.7s
+[l3list] anchor 3656 mask=20625278 list_n=8660 built in 0.01s t=49.7s
+[l3list] anchor 3657 mask=20625279 list_n=5168 built in 0.01s t=49.7s
+[l3list] anchor 3658 mask=20625342 list_n=5690 built in 0.00s t=49.7s
+[l3list] anchor 3659 mask=20625343 list_n=3360 built in 0.00s t=49.7s
+[l3list] anchor 3660 mask=20625406 list_n=7628 built in 0.01s t=49.7s
+[l3list] anchor 3661 mask=20625407 list_n=5128 built in 0.01s t=49.7s
+[l3list] anchor 3679 mask=20637438 list_n=6674 built in 0.00s t=49.7s
+[l3list] anchor 3680 mask=20637439 list_n=4236 built in 0.00s t=49.7s
+[l3list] anchor 3681 mask=20637502 list_n=4870 built in 0.00s t=49.7s
+[l3list] anchor 3682 mask=20637566 list_n=6674 built in 0.00s t=49.7s
+[l3list] anchor 3683 mask=20637567 list_n=4236 built in 0.00s t=49.7s
+[l3list] anchor 3684 mask=20637630 list_n=6674 built in 0.00s t=49.7s
+[l3list] anchor 3685 mask=20637631 list_n=4236 built in 0.00s t=49.7s
+[l3list] anchor 3686 mask=20637694 list_n=8289 built in 0.01s t=49.7s
+[l3list] anchor 3687 mask=20637695 list_n=6156 built in 0.00s t=49.7s
+[l3list] anchor 3705 mask=20641534 list_n=5062 built in 0.00s t=49.7s
+[l3list] anchor 3706 mask=20641535 list_n=3696 built in 0.01s t=49.8s
+[l3list] anchor 3707 mask=20641598 list_n=6674 built in 0.00s t=49.8s
+[l3list] anchor 3708 mask=20641599 list_n=4236 built in 0.00s t=49.8s
+[l3list] anchor 3709 mask=20641662 list_n=7628 built in 0.01s t=49.8s
+[l3list] anchor 3710 mask=20641663 list_n=5128 built in 0.00s t=49.8s
+[l3list] anchor 3711 mask=20641726 list_n=5670 built in 0.01s t=49.8s
+[l3list] anchor 3712 mask=20641727 list_n=3704 built in 0.00s t=49.8s
+[l3list] anchor 3713 mask=20641790 list_n=7198 built in 0.01s t=49.8s
+[l3list] anchor 3730 mask=20686527 list_n=2764 built in 0.00s t=49.8s
+[l3list] anchor 3731 mask=20686590 list_n=4928 built in 0.00s t=49.8s
+[l3list] anchor 3732 mask=20686591 list_n=2516 built in 0.00s t=49.8s
+[l3list] anchor 3733 mask=20686654 list_n=2945 built in 0.00s t=49.8s
+[l3list] anchor 3734 mask=20686655 list_n=1506 built in 0.00s t=49.8s
+[l3list] anchor 3735 mask=20686718 list_n=4456 built in 0.00s t=49.8s
+[l3list] anchor 3736 mask=20686719 list_n=2500 built in 0.00s t=49.8s
+[l3list] anchor 3737 mask=20686782 list_n=5690 built in 0.00s t=49.8s
+[l3list] anchor 3738 mask=20686783 list_n=3360 built in 0.00s t=49.8s
+[l3list] anchor 3739 mask=20686846 list_n=5670 built in 0.00s t=49.8s
+[l3list] anchor 3740 mask=20686847 list_n=3704 built in 0.00s t=49.8s
+[l3list] anchor 3761 mask=20690686 list_n=5940 built in 0.00s t=51.9s
+[l3list] anchor 3762 mask=20690687 list_n=3456 built in 0.01s t=52.4s
+[l3list] anchor 3763 mask=20690750 list_n=8660 built in 0.01s t=53.0s
+[l3list] anchor 3764 mask=20690751 list_n=5168 built in 0.01s t=53.6s
+[l3list] anchor 3765 mask=20690814 list_n=9876 built in 0.01s t=54.1s
+[l3list] anchor 3766 mask=20690815 list_n=6316 built in 0.01s t=54.5s
+[l3list] anchor 3767 mask=20690878 list_n=7476 built in 0.00s t=54.9s
+[l3list] anchor 3768 mask=20690879 list_n=5041 built in 0.01s t=55.3s
+[l3list] anchor 3769 mask=20690942 list_n=7868 built in 0.01s t=55.7s
+[chunk] rep0 pair 1000/23299 done triples=2705 cubes=0 t=56s
+[l3list] anchor 3785 mask=20702974 list_n=5670 built in 0.00s t=56.1s
+[l3list] anchor 3786 mask=20702975 list_n=3704 built in 0.01s t=56.5s
+[l3list] anchor 3787 mask=20703038 list_n=2968 built in 0.00s t=56.5s
+[l3list] anchor 3788 mask=20703039 list_n=2008 built in 0.00s t=56.5s
+[l3list] anchor 3789 mask=20703102 list_n=5062 built in 0.00s t=56.5s
+[l3list] anchor 3790 mask=20703103 list_n=3696 built in 0.00s t=56.5s
+[l3list] anchor 3791 mask=20703166 list_n=7628 built in 0.00s t=56.5s
+[l3list] anchor 3792 mask=20703167 list_n=5128 built in 0.01s t=56.9s
+[l3list] anchor 3793 mask=20703230 list_n=7198 built in 0.00s t=57.4s
+[l3list] anchor 3808 mask=20707070 list_n=5156 built in 0.00s t=58.2s
+[l3list] anchor 3809 mask=20707134 list_n=7628 built in 0.00s t=58.6s
+[l3list] anchor 3810 mask=20707135 list_n=5128 built in 0.00s t=58.9s
+[l3list] anchor 3811 mask=20707198 list_n=8688 built in 0.00s t=59.3s
+[l3list] anchor 3812 mask=20707262 list_n=7868 built in 0.01s t=59.8s
+[l3list] anchor 3824 mask=20883198 list_n=5690 built in 0.01s t=60.4s
+[l3list] anchor 3825 mask=20883199 list_n=3360 built in 0.00s t=60.4s
+[l3list] anchor 3826 mask=20883262 list_n=2446 built in 0.00s t=60.4s
+[l3list] anchor 3827 mask=20883263 list_n=1516 built in 0.00s t=60.4s
+[l3list] anchor 3828 mask=20883326 list_n=2956 built in 0.00s t=60.4s
+[l3list] anchor 3829 mask=20883327 list_n=2508 built in 0.00s t=60.4s
+[l3list] anchor 3830 mask=20883390 list_n=4456 built in 0.00s t=60.4s
+[l3list] anchor 3831 mask=20883391 list_n=2500 built in 0.00s t=60.4s
+[l3list] anchor 3832 mask=20883454 list_n=5062 built in 0.00s t=60.4s
+[l3list] anchor 3833 mask=20883455 list_n=3696 built in 0.00s t=60.4s
+[l3list] anchor 3855 mask=20887294 list_n=7476 built in 0.00s t=60.4s
+[l3list] anchor 3856 mask=20887295 list_n=5041 built in 0.01s t=60.4s
+[l3list] anchor 3857 mask=20887358 list_n=5690 built in 0.00s t=60.4s
+[l3list] anchor 3858 mask=20887359 list_n=3360 built in 0.00s t=60.4s
+[l3list] anchor 3859 mask=20887422 list_n=7476 built in 0.01s t=60.4s
+[l3list] anchor 3860 mask=20887423 list_n=5041 built in 0.01s t=60.4s
+[l3list] anchor 3861 mask=20887486 list_n=5940 built in 0.01s t=60.4s
+[l3list] anchor 3862 mask=20887487 list_n=3456 built in 0.00s t=60.4s
+[l3list] anchor 3863 mask=20887550 list_n=7868 built in 0.01s t=60.4s
+[l3list] anchor 3880 mask=20899582 list_n=7628 built in 0.00s t=60.4s
+[l3list] anchor 3881 mask=20899583 list_n=5128 built in 0.01s t=60.4s
+[l3list] anchor 3882 mask=20899646 list_n=2966 built in 0.00s t=60.4s
+[l3list] anchor 3883 mask=20899710 list_n=5062 built in 0.00s t=60.4s
+[l3list] anchor 3884 mask=20899711 list_n=3696 built in 0.00s t=60.5s
+[l3list] anchor 3885 mask=20899774 list_n=5670 built in 0.00s t=60.5s
+[l3list] anchor 3886 mask=20899775 list_n=3704 built in 0.00s t=60.5s
+[l3list] anchor 3887 mask=20899838 list_n=7198 built in 0.01s t=60.5s
+[l3list] anchor 3905 mask=20903678 list_n=7868 built in 0.01s t=60.5s
+[l3list] anchor 3906 mask=20903742 list_n=5670 built in 0.00s t=60.5s
+[l3list] anchor 3907 mask=20903743 list_n=3704 built in 0.01s t=60.5s
+[l3list] anchor 3908 mask=20903806 list_n=7868 built in 0.01s t=60.5s
+[l3list] anchor 3909 mask=20903870 list_n=6246 built in 0.00s t=60.5s
+[l3list] anchor 3920 mask=20948734 list_n=5670 built in 0.00s t=60.5s
+[l3list] anchor 3921 mask=20948735 list_n=3704 built in 0.01s t=60.5s
+[l3list] anchor 3922 mask=20948798 list_n=1736 built in 0.00s t=60.5s
+[l3list] anchor 3923 mask=20948799 list_n=1512 built in 0.01s t=60.5s
+[l3list] anchor 3924 mask=20948862 list_n=2470 built in 0.00s t=60.5s
+[l3list] anchor 3925 mask=20948863 list_n=2244 built in 0.01s t=60.5s
+[l3list] anchor 3926 mask=20948926 list_n=5062 built in 0.00s t=60.5s
+[l3list] anchor 3927 mask=20948927 list_n=3696 built in 0.01s t=60.5s
+[l3list] anchor 3928 mask=20948990 list_n=4628 built in 0.01s t=60.6s
+[l3list] anchor 3946 mask=20952830 list_n=7868 built in 0.00s t=61.6s
+[l3list] anchor 3947 mask=20952894 list_n=7628 built in 0.00s t=61.9s
+[l3list] anchor 3948 mask=20952895 list_n=5128 built in 0.00s t=62.2s
+[l3list] anchor 3949 mask=20952958 list_n=7868 built in 0.00s t=62.2s
+[chunk] rep0 pair 1100/23299 done triples=2891 cubes=0 t=62s
+[l3list] anchor 3950 mask=20953022 list_n=7868 built in 0.00s t=62.4s
+[l3list] anchor 3962 mask=20965118 list_n=7198 built in 0.00s t=63.0s
+[l3list] anchor 3963 mask=20965182 list_n=2234 built in 0.00s t=63.4s
+[l3list] anchor 3964 mask=20965183 list_n=2000 built in 0.00s t=63.4s
+[l3list] anchor 3965 mask=20965246 list_n=3824 built in 0.00s t=63.4s
+[l3list] anchor 3966 mask=20965310 list_n=7198 built in 0.00s t=63.4s
+[l3list] anchor 3976 mask=20969278 list_n=7198 built in 0.00s t=64.6s
+[l3list] anchor 2544 mask=15904319 list_n=1986 built in 0.00s t=65.0s
+[chunk] rep0 pair 1200/23299 done triples=3056 cubes=0 t=65s
+[chunk] rep0 pair 1300/23299 done triples=3193 cubes=0 t=74s
+[l3list] anchor 2545 mask=15904382 list_n=5365 built in 0.00s t=75.1s
+[chunk] rep0 pair 1400/23299 done triples=3700 cubes=0 t=76s
+[chunk] rep0 pair 1500/23299 done triples=5838 cubes=0 t=113s
+[l3list] anchor 2546 mask=15904383 list_n=3000 built in 0.00s t=149.1s
+[chunk] rep0 pair 1600/23299 done triples=6872 cubes=0 t=149s
+[chunk] rep0 pair 1700/23299 done triples=7476 cubes=0 t=191s
+[l3list] anchor 2547 mask=15904446 list_n=1922 built in 0.00s t=198.2s
+[chunk] rep0 pair 1800/23299 done triples=8097 cubes=0 t=206s
+[chunk] rep0 pair 1900/23299 done triples=8711 cubes=0 t=221s
+[l3list] anchor 2548 mask=15904447 list_n=1516 built in 0.00s t=226.3s
+[chunk] rep0 pair 2000/23299 done triples=8887 cubes=0 t=228s
+[l3list] anchor 2549 mask=15904510 list_n=2956 built in 0.00s t=234.3s
+[chunk] rep0 pair 2100/23299 done triples=9108 cubes=0 t=236s
+[l3list] anchor 2550 mask=15904511 list_n=2508 built in 0.00s t=282.7s
+[chunk] rep0 pair 2200/23299 done triples=10033 cubes=0 t=283s
+[l3list] anchor 2551 mask=15904574 list_n=5365 built in 0.00s t=290.8s
+[chunk] rep0 pair 2300/23299 done triples=10258 cubes=0 t=291s
+[progress] stage d t=300s pairs_raw=15621255 pairs_compat=647376 triples=10741 cubes=0
+[chunk] rep0 pair 2400/23299 done triples=11271 cubes=0 t=322s
+[l3list] anchor 2552 mask=15904575 list_n=3000 built in 0.00s t=343.1s
+[chunk] rep0 pair 2500/23299 done triples=11621 cubes=0 t=343s
+[chunk] rep0 pair 2600/23299 done triples=11799 cubes=0 t=349s
+[l3list] anchor 2553 mask=15904638 list_n=4456 built in 0.00s t=351.0s
+[chunk] rep0 pair 2700/23299 done triples=12751 cubes=0 t=384s
+[l3list] anchor 2554 mask=15904639 list_n=2500 built in 0.00s t=405.8s
+[chunk] rep0 pair 2800/23299 done triples=13002 cubes=0 t=420s
+[l3list] anchor 2555 mask=15904702 list_n=2956 built in 0.00s t=420.5s
+[chunk] rep0 pair 2900/23299 done triples=13342 cubes=0 t=442s
+[l3list] anchor 2556 mask=15904703 list_n=2508 built in 0.01s t=447.0s
+[l3list] anchor 2557 mask=15904766 list_n=2470 built in 0.00s t=451.4s
+[chunk] rep0 pair 3000/23299 done triples=13408 cubes=0 t=451s
+[l3list] anchor 2558 mask=15904767 list_n=2244 built in 0.00s t=456.8s
+[l3list] anchor 2559 mask=15906366 list_n=1858 built in 0.00s t=456.8s
+[l3list] anchor 3174 mask=20098751 list_n=1493 built in 0.00s t=456.8s
+[l3list] anchor 3175 mask=20098814 list_n=5365 built in 0.00s t=456.8s
+[l3list] anchor 3176 mask=20098815 list_n=3000 built in 0.00s t=456.8s
+[l3list] anchor 3177 mask=20098878 list_n=7600 built in 0.00s t=456.8s
+[l3list] anchor 3178 mask=20098879 list_n=3980 built in 0.00s t=456.8s
+[l3list] anchor 3179 mask=20098942 list_n=5352 built in 0.00s t=456.8s
+[l3list] anchor 3180 mask=20098943 list_n=2764 built in 0.00s t=456.8s
+[l3list] anchor 3181 mask=20099006 list_n=7862 built in 0.00s t=456.8s
+[l3list] anchor 3182 mask=20099007 list_n=4486 built in 0.00s t=456.8s
+[l3list] anchor 3183 mask=20099070 list_n=6674 built in 0.00s t=456.8s
+[l3list] anchor 3184 mask=20099071 list_n=4236 built in 0.00s t=456.8s
+[chunk] rep0 pair 3100/23299 done triples=13558 cubes=0 t=457s
+[l3list] anchor 3237 mask=20115135 list_n=1506 built in 0.00s t=456.8s
+[l3list] anchor 3238 mask=20115198 list_n=4456 built in 0.00s t=456.8s
+[l3list] anchor 3239 mask=20115199 list_n=2500 built in 0.00s t=456.8s
+[l3list] anchor 3240 mask=20115262 list_n=5352 built in 0.01s t=456.8s
+[l3list] anchor 3241 mask=20115263 list_n=2764 built in 0.00s t=456.8s
+[l3list] anchor 3242 mask=20115326 list_n=4928 built in 0.00s t=456.8s
+[l3list] anchor 3243 mask=20115327 list_n=2516 built in 0.00s t=456.9s
+[l3list] anchor 3244 mask=20115390 list_n=5690 built in 0.00s t=456.9s
+[l3list] anchor 3245 mask=20115391 list_n=3360 built in 0.00s t=456.9s
+[l3list] anchor 3246 mask=20115454 list_n=5670 built in 0.00s t=456.9s
+[l3list] anchor 3247 mask=20115455 list_n=3704 built in 0.00s t=456.9s
+[l3list] anchor 3298 mask=20164287 list_n=4486 built in 0.00s t=456.9s
+[l3list] anchor 3299 mask=20164350 list_n=6674 built in 0.01s t=456.9s
+[l3list] anchor 3300 mask=20164351 list_n=4236 built in 0.00s t=456.9s
+[l3list] anchor 3301 mask=20164414 list_n=7862 built in 0.00s t=456.9s
+[l3list] anchor 3302 mask=20164415 list_n=4486 built in 0.00s t=456.9s
+[l3list] anchor 3303 mask=20164478 list_n=6674 built in 0.00s t=456.9s
+[l3list] anchor 3304 mask=20164479 list_n=4236 built in 0.00s t=456.9s
+[l3list] anchor 3305 mask=20164542 list_n=11964 built in 0.01s t=456.9s
+[l3list] anchor 3306 mask=20164543 list_n=8289 built in 0.01s t=457.3s
+[l3list] anchor 3307 mask=20164606 list_n=8289 built in 0.01s t=458.0s
+[l3list] anchor 3308 mask=20164607 list_n=6156 built in 0.01s t=458.5s
+[l3list] anchor 3360 mask=20180671 list_n=4484 built in 0.00s t=458.5s
+[l3list] anchor 3361 mask=20180734 list_n=5062 built in 0.00s t=458.5s
+[l3list] anchor 3362 mask=20180735 list_n=3696 built in 0.00s t=458.5s
+[l3list] anchor 3363 mask=20180798 list_n=5690 built in 0.00s t=458.5s
+[l3list] anchor 3364 mask=20180799 list_n=3360 built in 0.01s t=459.2s
+[l3list] anchor 3365 mask=20180862 list_n=5670 built in 0.01s t=459.2s
+[l3list] anchor 3366 mask=20180863 list_n=3704 built in 0.01s t=459.2s
+[l3list] anchor 3367 mask=20180926 list_n=9912 built in 0.01s t=459.2s
+[l3list] anchor 3368 mask=20180927 list_n=7198 built in 0.02s t=460.1s
+[l3list] anchor 3369 mask=20180990 list_n=7198 built in 0.02s t=461.0s
+[chunk] rep0 pair 3200/23299 done triples=13751 cubes=0 t=462s
+[l3list] anchor 3417 mask=20360895 list_n=3436 built in 0.00s t=462.0s
+[l3list] anchor 3418 mask=20360958 list_n=8660 built in 0.00s t=462.0s
+[l3list] anchor 3419 mask=20360959 list_n=5168 built in 0.01s t=462.8s
+[l3list] anchor 3420 mask=20361022 list_n=7862 built in 0.01s t=462.8s
+[l3list] anchor 3421 mask=20361023 list_n=4486 built in 0.00s t=462.8s
+[l3list] anchor 3422 mask=20361086 list_n=5690 built in 0.00s t=462.9s
+[l3list] anchor 3423 mask=20361087 list_n=3360 built in 0.01s t=464.5s
+[l3list] anchor 3424 mask=20361150 list_n=8660 built in 0.01s t=464.5s
+[l3list] anchor 3425 mask=20361151 list_n=5168 built in 0.01s t=465.9s
+[l3list] anchor 3426 mask=20361214 list_n=7628 built in 0.00s t=465.9s
+[l3list] anchor 3427 mask=20361215 list_n=5128 built in 0.01s t=466.7s
+[l3list] anchor 3480 mask=20377279 list_n=5168 built in 0.00s t=470.6s
+[l3list] anchor 3481 mask=20377342 list_n=9876 built in 0.00s t=470.6s
+[l3list] anchor 3482 mask=20377343 list_n=6316 built in 0.01s t=471.6s
+[l3list] anchor 3483 mask=20377406 list_n=5690 built in 0.00s t=471.6s
+[l3list] anchor 3484 mask=20377407 list_n=3360 built in 0.01s t=472.3s
+[l3list] anchor 3485 mask=20377470 list_n=5940 built in 0.01s t=472.3s
+[l3list] anchor 3486 mask=20377471 list_n=3456 built in 0.01s t=474.9s
+[l3list] anchor 3487 mask=20377534 list_n=7476 built in 0.01s t=474.9s
+[l3list] anchor 3488 mask=20377535 list_n=5041 built in 0.00s t=476.1s
+[l3list] anchor 3489 mask=20377598 list_n=7868 built in 0.00s t=476.1s
+[l3list] anchor 3537 mask=20426431 list_n=5168 built in 0.00s t=477.2s
+[l3list] anchor 3538 mask=20426494 list_n=7628 built in 0.00s t=477.5s
+[l3list] anchor 3539 mask=20426495 list_n=5128 built in 0.01s t=477.9s
+[l3list] anchor 3540 mask=20426558 list_n=6480 built in 0.00s t=477.9s
+[l3list] anchor 3541 mask=20426559 list_n=4484 built in 0.01s t=478.9s
+[l3list] anchor 3542 mask=20426622 list_n=5062 built in 0.01s t=478.9s
+[l3list] anchor 3543 mask=20426623 list_n=3696 built in 0.01s t=478.9s
+[l3list] anchor 3544 mask=20426686 list_n=9912 built in 0.01s t=478.9s
+[l3list] anchor 3545 mask=20426687 list_n=7198 built in 0.01s t=480.4s
+[l3list] anchor 3546 mask=20426750 list_n=7198 built in 0.02s t=482.0s
+[chunk] rep0 pair 3300/23299 done triples=14941 cubes=0 t=486s
+[l3list] anchor 3593 mask=20442815 list_n=7198 built in 0.01s t=487.9s
+[l3list] anchor 3594 mask=20442878 list_n=8688 built in 0.01s t=489.2s
+[l3list] anchor 3595 mask=20442942 list_n=5200 built in 0.01s t=489.8s
+[l3list] anchor 3596 mask=20442943 list_n=3824 built in 0.01s t=492.5s
+[l3list] anchor 3597 mask=20443006 list_n=5156 built in 0.01s t=492.5s
+[l3list] anchor 3598 mask=20443070 list_n=9918 built in 0.02s t=492.5s
+[l3list] anchor 3635 mask=20623039 list_n=1514 built in 0.00s t=494.0s
+[l3list] anchor 3636 mask=20623102 list_n=5690 built in 0.00s t=494.0s
+[l3list] anchor 3637 mask=20623103 list_n=3360 built in 0.00s t=494.0s
+[l3list] anchor 3638 mask=20623166 list_n=7862 built in 0.00s t=494.0s
+[l3list] anchor 3639 mask=20623167 list_n=4486 built in 0.00s t=494.0s
+[l3list] anchor 3640 mask=20623230 list_n=5690 built in 0.00s t=494.0s
+[l3list] anchor 3641 mask=20623231 list_n=3360 built in 0.01s t=494.6s
+[l3list] anchor 3642 mask=20623294 list_n=8660 built in 0.01s t=494.6s
+[l3list] anchor 3643 mask=20623295 list_n=5168 built in 0.01s t=495.2s
+[l3list] anchor 3644 mask=20623358 list_n=7628 built in 0.01s t=495.2s
+[l3list] anchor 3645 mask=20623359 list_n=5128 built in 0.02s t=495.7s
+[l3list] anchor 3691 mask=20639423 list_n=2008 built in 0.00s t=495.7s
+[l3list] anchor 3692 mask=20639486 list_n=5062 built in 0.01s t=495.7s
+[l3list] anchor 3693 mask=20639487 list_n=3696 built in 0.01s t=495.7s
+[l3list] anchor 3694 mask=20639550 list_n=6674 built in 0.01s t=495.7s
+[l3list] anchor 3695 mask=20639551 list_n=4236 built in 0.01s t=495.7s
+[l3list] anchor 3696 mask=20639614 list_n=5670 built in 0.01s t=495.7s
+[l3list] anchor 3697 mask=20639615 list_n=3704 built in 0.01s t=495.7s
+[l3list] anchor 3698 mask=20639678 list_n=7628 built in 0.01s t=495.7s
+[l3list] anchor 3699 mask=20639679 list_n=5128 built in 0.00s t=495.7s
+[l3list] anchor 3700 mask=20639742 list_n=7198 built in 0.00s t=495.7s
+[l3list] anchor 3745 mask=20688575 list_n=3360 built in 0.00s t=495.8s
+[l3list] anchor 3746 mask=20688638 list_n=5670 built in 0.00s t=495.8s
+[l3list] anchor 3747 mask=20688639 list_n=3704 built in 0.00s t=495.8s
+[l3list] anchor 3748 mask=20688702 list_n=6480 built in 0.00s t=495.8s
+[l3list] anchor 3749 mask=20688703 list_n=4484 built in 0.01s t=496.4s
+[l3list] anchor 3750 mask=20688766 list_n=5062 built in 0.00s t=496.4s
+[l3list] anchor 3751 mask=20688767 list_n=3696 built in 0.01s t=496.4s
+[l3list] anchor 3752 mask=20688830 list_n=9912 built in 0.01s t=496.4s
+[l3list] anchor 3753 mask=20688831 list_n=7198 built in 0.01s t=497.0s
+[l3list] anchor 3754 mask=20688894 list_n=7198 built in 0.01s t=497.8s
+[chunk] rep0 pair 3400/23299 done triples=15156 cubes=0 t=498s
+[l3list] anchor 3797 mask=20705022 list_n=4628 built in 0.01s t=498.4s
+[l3list] anchor 3798 mask=20705086 list_n=5062 built in 0.00s t=498.4s
+[l3list] anchor 3799 mask=20705087 list_n=3696 built in 0.01s t=498.4s
+[l3list] anchor 3800 mask=20705150 list_n=4628 built in 0.00s t=498.4s
+[l3list] anchor 3801 mask=20705214 list_n=8688 built in 0.01s t=498.4s
+[l3list] anchor 3840 mask=20885246 list_n=9912 built in 0.02s t=500.4s
+[l3list] anchor 3841 mask=20885247 list_n=7198 built in 0.01s t=501.1s
+[l3list] anchor 3842 mask=20885310 list_n=6480 built in 0.00s t=501.4s
+[l3list] anchor 3843 mask=20885311 list_n=4484 built in 0.00s t=501.4s
+[l3list] anchor 3844 mask=20885374 list_n=5200 built in 0.01s t=501.4s
+[l3list] anchor 3845 mask=20885375 list_n=3824 built in 0.01s t=502.8s
+[l3list] anchor 3846 mask=20885438 list_n=9876 built in 0.01s t=502.8s
+[l3list] anchor 3847 mask=20885439 list_n=6316 built in 0.02s t=504.6s
+[l3list] anchor 3848 mask=20885502 list_n=8688 built in 0.01s t=504.6s
+[l3list] anchor 3894 mask=20901630 list_n=8688 built in 0.01s t=506.3s
+[l3list] anchor 3895 mask=20901694 list_n=5062 built in 0.00s t=506.7s
+[l3list] anchor 3896 mask=20901695 list_n=3696 built in 0.00s t=506.7s
+[l3list] anchor 3897 mask=20901758 list_n=5156 built in 0.01s t=506.7s
+[l3list] anchor 3898 mask=20901822 list_n=7868 built in 0.00s t=506.7s
+[l3list] anchor 3935 mask=20950782 list_n=7198 built in 0.01s t=507.4s
+[l3list] anchor 3936 mask=20950846 list_n=4754 built in 0.00s t=507.8s
+[l3list] anchor 3937 mask=20950847 list_n=3992 built in 0.00s t=508.1s
+[l3list] anchor 3938 mask=20950910 list_n=3824 built in 0.00s t=508.1s
+[l3list] anchor 3939 mask=20950974 list_n=8688 built in 0.01s t=508.1s
+[chunk] rep0 pair 3500/23299 done triples=15384 cubes=0 t=509s
+[l3list] anchor 3971 mask=20967230 list_n=3824 built in 0.00s t=509.9s
+[l3list] anchor 2560 mask=15906367 list_n=996 built in 0.00s t=509.9s
+[chunk] rep0 pair 3600/23299 done triples=15436 cubes=0 t=511s
+[chunk] rep0 pair 3700/23299 done triples=15505 cubes=0 t=520s
+[l3list] anchor 2561 mask=15906430 list_n=2945 built in 0.00s t=520.6s
+[chunk] rep0 pair 3800/23299 done triples=17100 cubes=0 t=530s
+[chunk] rep0 pair 3900/23299 done triples=20293 cubes=0 t=596s
+[progress] stage d t=600s pairs_raw=15621255 pairs_compat=647376 triples=20416 cubes=0
+[l3list] anchor 2562 mask=15906431 list_n=1506 built in 0.00s t=684.5s
+[chunk] rep0 pair 4000/23299 done triples=21733 cubes=0 t=685s
+[chunk] rep0 pair 4100/23299 done triples=22624 cubes=0 t=737s
+[l3list] anchor 2563 mask=15906494 list_n=948 built in 0.00s t=739.4s
+[chunk] rep0 pair 4200/23299 done triples=22636 cubes=0 t=739s
+[chunk] rep0 pair 4300/23299 done triples=22636 cubes=0 t=739s
+[l3list] anchor 2564 mask=15906558 list_n=1736 built in 0.00s t=739.5s
+[chunk] rep0 pair 4400/23299 done triples=22894 cubes=0 t=749s
+[l3list] anchor 2565 mask=15906559 list_n=1512 built in 0.01s t=758.5s
+[chunk] rep0 pair 4500/23299 done triples=22978 cubes=0 t=759s
+[l3list] anchor 2566 mask=15906622 list_n=2446 built in 0.00s t=758.6s
+[chunk] rep0 pair 4600/23299 done triples=23242 cubes=0 t=764s
+[chunk] rep0 pair 4700/23299 done triples=23807 cubes=0 t=791s
+[l3list] anchor 2567 mask=15906623 list_n=1516 built in 0.00s t=805.2s
+[chunk] rep0 pair 4800/23299 done triples=24021 cubes=0 t=806s
+[l3list] anchor 2568 mask=15906686 list_n=2480 built in 0.00s t=814.9s
+[chunk] rep0 pair 4900/23299 done triples=24487 cubes=0 t=823s
+[progress] stage d t=900s pairs_raw=15621255 pairs_compat=647376 triples=25802 cubes=0
+[l3list] anchor 2569 mask=15906687 list_n=1368 built in 0.01s t=926.2s
+[chunk] rep0 pair 5000/23299 done triples=25934 cubes=0 t=926s
+[l3list] anchor 2570 mask=15906750 list_n=1225 built in 0.00s t=951.3s
+[chunk] rep0 pair 5100/23299 done triples=26119 cubes=0 t=951s
+[l3list] anchor 2571 mask=15906814 list_n=1368 built in 0.00s t=951.5s
+[chunk] rep0 pair 5200/23299 done triples=26122 cubes=0 t=954s
+[l3list] anchor 2572 mask=15906815 list_n=1252 built in 0.00s t=954.0s
+[l3list] anchor 2573 mask=15908414 list_n=2904 built in 0.00s t=954.0s
+[chunk] rep0 pair 5300/23299 done triples=26374 cubes=0 t=956s
+[chunk] rep0 pair 5400/23299 done triples=26900 cubes=0 t=976s
+[l3list] anchor 2574 mask=15908415 list_n=1516 built in 0.00s t=994.0s
+[chunk] rep0 pair 5500/23299 done triples=27078 cubes=0 t=994s
+[chunk] rep0 pair 5600/23299 done triples=27142 cubes=0 t=999s
+[l3list] anchor 2575 mask=15908478 list_n=4456 built in 0.00s t=999.3s
+[chunk] rep0 pair 5700/23299 done triples=28146 cubes=0 t=1038s
+[l3list] anchor 2576 mask=15908479 list_n=2500 built in 0.00s t=1049.7s
+[l3list] anchor 2577 mask=15908542 list_n=1460 built in 0.00s t=1071.4s
+[chunk] rep0 pair 5800/23299 done triples=28330 cubes=0 t=1071s
+[l3list] anchor 2578 mask=15908543 list_n=1516 built in 0.00s t=1078.9s
+[chunk] rep0 pair 5900/23299 done triples=28426 cubes=0 t=1079s
+[l3list] anchor 2579 mask=15908606 list_n=2470 built in 0.00s t=1078.9s
+[chunk] rep0 pair 6000/23299 done triples=28466 cubes=0 t=1083s
+[l3list] anchor 2580 mask=15908607 list_n=2244 built in 0.00s t=1083.3s
+[l3list] anchor 2581 mask=15908670 list_n=4456 built in 0.00s t=1083.3s
+[chunk] rep0 pair 6100/23299 done triples=28818 cubes=0 t=1097s
+[l3list] anchor 2582 mask=15908671 list_n=2500 built in 0.00s t=1125.4s
+[chunk] rep0 pair 6200/23299 done triples=29188 cubes=0 t=1139s
+[l3list] anchor 2583 mask=15908734 list_n=3972 built in 0.00s t=1142.2s
+[l3list] anchor 2584 mask=15908735 list_n=2224 built in 0.00s t=1175.3s
+[chunk] rep0 pair 6300/23299 done triples=29548 cubes=0 t=1185s
+[l3list] anchor 2585 mask=15908798 list_n=2470 built in 0.00s t=1186.5s
+[l3list] anchor 2586 mask=15908799 list_n=2244 built in 0.00s t=1189.0s
+[l3list] anchor 2587 mask=15908862 list_n=2224 built in 0.00s t=1189.1s
+[chunk] rep0 pair 6400/23299 done triples=29567 cubes=0 t=1189s
+[l3list] anchor 2588 mask=15918654 list_n=1870 built in 0.00s t=1189.8s
+[l3list] anchor 3206 mask=20102847 list_n=1756 built in 0.00s t=1189.9s
+[l3list] anchor 3207 mask=20102910 list_n=2956 built in 0.00s t=1189.9s
+[l3list] anchor 3208 mask=20102911 list_n=2508 built in 0.00s t=1189.9s
+[l3list] anchor 3209 mask=20102974 list_n=7862 built in 0.00s t=1189.9s
+[l3list] anchor 3210 mask=20102975 list_n=4486 built in 0.00s t=1189.9s
+[l3list] anchor 3211 mask=20103038 list_n=5690 built in 0.01s t=1189.9s
+[l3list] anchor 3212 mask=20103039 list_n=3360 built in 0.00s t=1189.9s
+[l3list] anchor 3213 mask=20103102 list_n=6480 built in 0.00s t=1189.9s
+[l3list] anchor 3214 mask=20103103 list_n=4484 built in 0.01s t=1189.9s
+[l3list] anchor 3215 mask=20103166 list_n=5062 built in 0.00s t=1189.9s
+[l3list] anchor 3216 mask=20103167 list_n=3696 built in 0.01s t=1189.9s
+[chunk] rep0 pair 6500/23299 done triples=30066 cubes=0 t=1190s
+[l3list] anchor 3330 mask=20168383 list_n=4484 built in 0.01s t=1196.5s
+[l3list] anchor 3331 mask=20168446 list_n=5062 built in 0.02s t=1196.5s
+[l3list] anchor 3332 mask=20168447 list_n=3696 built in 0.01s t=1196.5s
+[l3list] anchor 3333 mask=20168510 list_n=8660 built in 0.01s t=1196.5s
+[l3list] anchor 3334 mask=20168511 list_n=5168 built in 0.00s t=1197.3s
+[l3list] anchor 3335 mask=20168574 list_n=7628 built in 0.00s t=1197.3s
+[l3list] anchor 3336 mask=20168575 list_n=5128 built in 0.01s t=1198.1s
+[l3list] anchor 3337 mask=20168638 list_n=9912 built in 0.03s t=1198.8s
+[l3list] anchor 3338 mask=20168639 list_n=7198 built in 0.01s t=1199.8s
+[progress] stage d t=1200s pairs_raw=15621255 pairs_compat=647376 triples=30597 cubes=0
+[l3list] anchor 3339 mask=20168702 list_n=7198 built in 0.01s t=1201.2s
+[l3list] anchor 3449 mask=20364991 list_n=5168 built in 0.01s t=1210.4s
+[l3list] anchor 3450 mask=20365054 list_n=7476 built in 0.00s t=1210.4s
+[chunk] rep0 pair 6600/23299 done triples=31501 cubes=0 t=1211s
+[l3list] anchor 3451 mask=20365055 list_n=5041 built in 0.01s t=1211.1s
+[l3list] anchor 3452 mask=20365118 list_n=8660 built in 0.01s t=1211.1s
+[l3list] anchor 3453 mask=20365119 list_n=5168 built in 0.00s t=1213.6s
+[l3list] anchor 3454 mask=20365182 list_n=7476 built in 0.01s t=1213.6s
+[l3list] anchor 3455 mask=20365183 list_n=5041 built in 0.01s t=1215.0s
+[l3list] anchor 3456 mask=20365246 list_n=9876 built in 0.01s t=1216.2s
+[l3list] anchor 3457 mask=20365247 list_n=6316 built in 0.01s t=1217.7s
+[l3list] anchor 3458 mask=20365310 list_n=7868 built in 0.02s t=1218.3s
+[l3list] anchor 3567 mask=20430527 list_n=6316 built in 0.00s t=1228.5s
+[l3list] anchor 3568 mask=20430590 list_n=7868 built in 0.00s t=1228.7s
+[l3list] anchor 3569 mask=20430654 list_n=9876 built in 0.00s t=1229.0s
+[l3list] anchor 3570 mask=20430655 list_n=6316 built in 0.00s t=1230.0s
+[l3list] anchor 3571 mask=20430718 list_n=7868 built in 0.01s t=1230.3s
+[l3list] anchor 3572 mask=20430782 list_n=11744 built in 0.01s t=1231.1s
+[chunk] rep0 pair 6700/23299 done triples=32483 cubes=0 t=1234s
+[l3list] anchor 3667 mask=20627135 list_n=2234 built in 0.00s t=1236.1s
+[l3list] anchor 3668 mask=20627198 list_n=5200 built in 0.01s t=1236.1s
+[l3list] anchor 3669 mask=20627199 list_n=3824 built in 0.01s t=1236.1s
+[l3list] anchor 3670 mask=20627262 list_n=11964 built in 0.01s t=1236.1s
+[l3list] anchor 3671 mask=20627263 list_n=8289 built in 0.01s t=1236.8s
+[l3list] anchor 3672 mask=20627326 list_n=9912 built in 0.00s t=1236.8s
+[l3list] anchor 3673 mask=20627327 list_n=7198 built in 0.01s t=1237.4s
+[l3list] anchor 3674 mask=20627390 list_n=9912 built in 0.01s t=1238.0s
+[l3list] anchor 3675 mask=20627391 list_n=7198 built in 0.01s t=1238.5s
+[l3list] anchor 3676 mask=20627454 list_n=8688 built in 0.00s t=1238.8s
+[l3list] anchor 3776 mask=20692734 list_n=5156 built in 0.01s t=1244.1s
+[l3list] anchor 3777 mask=20692798 list_n=9912 built in 0.01s t=1244.1s
+[l3list] anchor 3778 mask=20692799 list_n=7198 built in 0.01s t=1244.9s
+[l3list] anchor 3779 mask=20692862 list_n=8688 built in 0.01s t=1244.9s
+[l3list] anchor 3780 mask=20692926 list_n=9918 built in 0.01s t=1245.7s
+[chunk] rep0 pair 6800/23299 done triples=33101 cubes=0 t=1247s
+[l3list] anchor 3870 mask=20889342 list_n=9918 built in 0.01s t=1256.8s
+[l3list] anchor 3871 mask=20889406 list_n=9912 built in 0.01s t=1257.2s
+[l3list] anchor 3872 mask=20889407 list_n=7198 built in 0.00s t=1258.7s
+[l3list] anchor 3873 mask=20889470 list_n=9918 built in 0.01s t=1259.0s
+[l3list] anchor 3874 mask=20889534 list_n=11744 built in 0.01s t=1259.9s
+[l3list] anchor 3955 mask=20954942 list_n=8688 built in 0.01s t=1265.9s
+[l3list] anchor 2589 mask=15918655 list_n=996 built in 0.00s t=1266.3s
+[chunk] rep0 pair 6900/23299 done triples=33680 cubes=0 t=1266s
+[chunk] rep0 pair 7000/23299 done triples=34023 cubes=0 t=1278s
+[chunk] rep0 pair 7100/23299 done triples=34270 cubes=0 t=1290s
+[l3list] anchor 2590 mask=15918718 list_n=7862 built in 0.00s t=1292.0s
+[chunk] rep0 pair 7200/23299 done triples=40056 cubes=0 t=1440s
+[progress] stage d t=1500s pairs_raw=15621255 pairs_compat=647376 triples=41694 cubes=0
+[chunk] rep0 pair 7300/23299 done triples=45975 cubes=0 t=1689s
+[progress] stage d t=1800s pairs_raw=15621255 pairs_compat=647376 triples=47738 cubes=0
+[l3list] anchor 2591 mask=15918719 list_n=4486 built in 0.00s t=1829.4s
+[chunk] rep0 pair 7400/23299 done triples=49247 cubes=0 t=1850s
+[l3list] anchor 2592 mask=15918782 list_n=1951 built in 0.00s t=1983.7s
+[chunk] rep0 pair 7500/23299 done triples=51575 cubes=0 t=1984s
+[chunk] rep0 pair 7600/23299 done triples=53600 cubes=0 t=2005s
+[chunk] rep0 pair 7700/23299 done triples=55414 cubes=0 t=2046s
+[l3list] anchor 2593 mask=15918783 list_n=1756 built in 0.00s t=2066.8s
+[chunk] rep0 pair 7800/23299 done triples=56276 cubes=0 t=2075s
+[l3list] anchor 2594 mask=15918846 list_n=6480 built in 0.00s t=2091.5s
+[progress] stage d t=2100s pairs_raw=15621255 pairs_compat=647376 triples=57383 cubes=0
+[chunk] rep0 pair 7900/23299 done triples=58425 cubes=0 t=2142s
+[l3list] anchor 2595 mask=15918847 list_n=4484 built in 0.00s t=2303.6s
+[chunk] rep0 pair 8000/23299 done triples=61588 cubes=0 t=2305s
+[l3list] anchor 2596 mask=15918910 list_n=1922 built in 0.00s t=2370.2s
+[chunk] rep0 pair 8100/23299 done triples=62572 cubes=0 t=2370s
+[chunk] rep0 pair 8200/23299 done triples=63085 cubes=0 t=2377s
+[l3list] anchor 2597 mask=15918911 list_n=1516 built in 0.00s t=2383.3s
+[chunk] rep0 pair 8300/23299 done triples=63288 cubes=0 t=2383s
+[chunk] rep0 pair 8400/23299 done triples=63405 cubes=0 t=2387s
+[l3list] anchor 2598 mask=15918974 list_n=5690 built in 0.00s t=2389.0s
+[progress] stage d t=2400s pairs_raw=15621255 pairs_compat=647376 triples=64484 cubes=0
+[chunk] rep0 pair 8500/23299 done triples=65606 cubes=0 t=2428s
+[l3list] anchor 2599 mask=15918975 list_n=3360 built in 0.00s t=2456.6s
+[chunk] rep0 pair 8600/23299 done triples=66880 cubes=0 t=2480s
+[l3list] anchor 2600 mask=15919038 list_n=2956 built in 0.00s t=2484.6s
+[chunk] rep0 pair 8700/23299 done triples=67089 cubes=0 t=2489s
+[l3list] anchor 2601 mask=15919039 list_n=2508 built in 0.00s t=2495.0s
+[l3list] anchor 2602 mask=15919102 list_n=5062 built in 0.00s t=2497.3s
+[chunk] rep0 pair 8800/23299 done triples=67214 cubes=0 t=2497s
+[l3list] anchor 2603 mask=15919103 list_n=3696 built in 0.00s t=2506.6s
+[l3list] anchor 2604 mask=15920702 list_n=2916 built in 0.00s t=2506.7s
+[chunk] rep0 pair 8900/23299 done triples=67414 cubes=0 t=2507s
+[chunk] rep0 pair 9000/23299 done triples=68116 cubes=0 t=2514s
+[chunk] rep0 pair 9100/23299 done triples=68617 cubes=0 t=2527s
+[l3list] anchor 2605 mask=15920703 list_n=1514 built in 0.00s t=2530.6s
+[chunk] rep0 pair 9200/23299 done triples=68789 cubes=0 t=2534s
+[l3list] anchor 2606 mask=15920766 list_n=5690 built in 0.00s t=2537.6s
+[chunk] rep0 pair 9300/23299 done triples=70138 cubes=0 t=2557s
+[l3list] anchor 2607 mask=15920767 list_n=3360 built in 0.00s t=2624.4s
+[chunk] rep0 pair 9400/23299 done triples=71947 cubes=0 t=2626s
+[l3list] anchor 2608 mask=15920830 list_n=2952 built in 0.00s t=2656.9s
+[chunk] rep0 pair 9500/23299 done triples=73135 cubes=0 t=2669s
+[progress] stage d t=2700s pairs_raw=15621255 pairs_compat=647376 triples=74033 cubes=0
+[l3list] anchor 2609 mask=15920831 list_n=2234 built in 0.00s t=2701.9s
+[chunk] rep0 pair 9600/23299 done triples=74208 cubes=0 t=2707s
+[l3list] anchor 2610 mask=15920894 list_n=5200 built in 0.01s t=2722.1s
+[l3list] anchor 2611 mask=15920895 list_n=3824 built in 0.00s t=2778.2s
+[chunk] rep0 pair 9700/23299 done triples=75344 cubes=0 t=2778s
+[l3list] anchor 2612 mask=15920958 list_n=5690 built in 0.00s t=2794.2s
+[chunk] rep0 pair 9800/23299 done triples=75861 cubes=0 t=2800s
+[l3list] anchor 2613 mask=15920959 list_n=3360 built in 0.00s t=2806.2s
+[chunk] rep0 pair 9900/23299 done triples=76077 cubes=0 t=2809s
+[l3list] anchor 2614 mask=15921022 list_n=5940 built in 0.00s t=2809.9s
+[l3list] anchor 2615 mask=15921023 list_n=3456 built in 0.00s t=2831.8s
+[chunk] rep0 pair 10000/23299 done triples=76691 cubes=0 t=2836s
+[l3list] anchor 2616 mask=15921086 list_n=5200 built in 0.00s t=2839.0s
+[l3list] anchor 2617 mask=15921087 list_n=3824 built in 0.00s t=2845.3s
+[chunk] rep0 pair 10100/23299 done triples=76903 cubes=0 t=2847s
+[l3list] anchor 2618 mask=15921150 list_n=5156 built in 0.00s t=2847.2s
+[l3list] anchor 2619 mask=15922750 list_n=2446 built in 0.00s t=2847.2s
+[chunk] rep0 pair 10200/23299 done triples=77204 cubes=0 t=2850s
+[chunk] rep0 pair 10300/23299 done triples=78113 cubes=0 t=2865s
+[l3list] anchor 2620 mask=15922751 list_n=1516 built in 0.00s t=2877.2s
+[chunk] rep0 pair 10400/23299 done triples=78469 cubes=0 t=2877s
+[chunk] rep0 pair 10500/23299 done triples=78637 cubes=0 t=2884s
+[l3list] anchor 2621 mask=15922814 list_n=6480 built in 0.00s t=2884.5s
+[progress] stage d t=3000s pairs_raw=15621255 pairs_compat=647376 triples=82202 cubes=0
+[chunk] rep0 pair 10600/23299 done triples=82752 cubes=0 t=3026s
+[l3list] anchor 2622 mask=15922815 list_n=4484 built in 0.00s t=3064.3s
+[l3list] anchor 2623 mask=15922878 list_n=1736 built in 0.00s t=3122.0s
+[chunk] rep0 pair 10700/23299 done triples=84412 cubes=0 t=3122s
+[chunk] rep0 pair 10800/23299 done triples=84756 cubes=0 t=3135s
+[l3list] anchor 2624 mask=15922879 list_n=1512 built in 0.00s t=3135.2s
+[l3list] anchor 2625 mask=15922942 list_n=4754 built in 0.00s t=3135.2s
+[chunk] rep0 pair 10900/23299 done triples=85251 cubes=0 t=3149s
+[l3list] anchor 2626 mask=15922943 list_n=3992 built in 0.00s t=3180.9s
+[l3list] anchor 2627 mask=15923006 list_n=2956 built in 0.00s t=3186.7s
+[chunk] rep0 pair 11000/23299 done triples=85797 cubes=0 t=3187s
+[l3list] anchor 2628 mask=15923007 list_n=2508 built in 0.00s t=3202.3s
+[chunk] rep0 pair 11100/23299 done triples=86298 cubes=0 t=3202s
+[l3list] anchor 2629 mask=15923070 list_n=5200 built in 0.00s t=3206.4s
+[chunk] rep0 pair 11200/23299 done triples=87265 cubes=0 t=3234s
+[l3list] anchor 2630 mask=15923071 list_n=3824 built in 0.00s t=3247.9s
+[l3list] anchor 2631 mask=15923134 list_n=2470 built in 0.00s t=3263.6s
+[chunk] rep0 pair 11300/23299 done triples=87621 cubes=0 t=3265s
+[l3list] anchor 2632 mask=15923135 list_n=2244 built in 0.00s t=3264.7s
+[l3list] anchor 2633 mask=15923198 list_n=3824 built in 0.00s t=3264.7s
+[l3list] anchor 2634 mask=15924798 list_n=2966 built in 0.00s t=3267.4s
+[chunk] rep0 pair 11400/23299 done triples=87651 cubes=0 t=3267s
+[l3list] anchor 2635 mask=15924862 list_n=5062 built in 0.00s t=3267.5s
+[chunk] rep0 pair 11500/23299 done triples=87651 cubes=0 t=3267s
+[l3list] anchor 2636 mask=15924863 list_n=3696 built in 0.00s t=3275.6s
+[l3list] anchor 2637 mask=15924926 list_n=2234 built in 0.00s t=3275.6s
+[chunk] rep0 pair 11600/23299 done triples=87853 cubes=0 t=3276s
+[l3list] anchor 2638 mask=15924927 list_n=2000 built in 0.00s t=3280.7s
+[l3list] anchor 2639 mask=15924990 list_n=3824 built in 0.00s t=3280.7s
+[chunk] rep0 pair 11700/23299 done triples=87947 cubes=0 t=3283s
+[l3list] anchor 2640 mask=15925054 list_n=5062 built in 0.00s t=3283.5s
+[l3list] anchor 2641 mask=15925055 list_n=3696 built in 0.00s t=3284.8s
+[l3list] anchor 2642 mask=15925118 list_n=5156 built in 0.00s t=3284.8s
+[chunk] rep0 pair 11800/23299 done triples=87977 cubes=0 t=3285s
+[l3list] anchor 2643 mask=15925182 list_n=3824 built in 0.00s t=3286.6s
+[l3list] anchor 2644 mask=15967806 list_n=3728 built in 0.00s t=3286.6s
+[chunk] rep0 pair 11900/23299 done triples=88171 cubes=0 t=3287s
+[l3list] anchor 3268 mask=20119231 list_n=1512 built in 0.00s t=3286.6s
+[l3list] anchor 3269 mask=20119294 list_n=2470 built in 0.00s t=3286.6s
+[l3list] anchor 3270 mask=20119295 list_n=2244 built in 0.00s t=3286.6s
+[l3list] anchor 3271 mask=20119358 list_n=6674 built in 0.00s t=3286.6s
+[l3list] anchor 3272 mask=20119359 list_n=4236 built in 0.00s t=3286.6s
+[l3list] anchor 3273 mask=20119422 list_n=5670 built in 0.00s t=3286.6s
+[l3list] anchor 3274 mask=20119423 list_n=3704 built in 0.00s t=3286.6s
+[l3list] anchor 3275 mask=20119486 list_n=5062 built in 0.00s t=3286.6s
+[l3list] anchor 3276 mask=20119487 list_n=3696 built in 0.00s t=3286.6s
+[l3list] anchor 3277 mask=20119550 list_n=4628 built in 0.00s t=3286.6s
+[chunk] rep0 pair 12000/23299 done triples=88553 cubes=0 t=3287s
+[l3list] anchor 3510 mask=20381375 list_n=5128 built in 0.00s t=3294.4s
+[l3list] anchor 3511 mask=20381438 list_n=7868 built in 0.00s t=3294.4s
+[l3list] anchor 3512 mask=20381502 list_n=7628 built in 0.00s t=3294.6s
+[l3list] anchor 3513 mask=20381503 list_n=5128 built in 0.00s t=3294.8s
+[l3list] anchor 3514 mask=20381566 list_n=7868 built in 0.00s t=3294.8s
+[l3list] anchor 3515 mask=20381630 list_n=7868 built in 0.00s t=3295.0s
+[chunk] rep0 pair 12100/23299 done triples=89406 cubes=0 t=3295s
+[chunk] rep0 pair 12200/23299 done triples=90016 cubes=0 t=3300s
+[l3list] anchor 3719 mask=20643519 list_n=2000 built in 0.00s t=3300.0s
+[l3list] anchor 3720 mask=20643582 list_n=3824 built in 0.00s t=3300.0s
+[l3list] anchor 3721 mask=20643646 list_n=8289 built in 0.00s t=3300.0s
+[progress] stage d t=3300s pairs_raw=15621255 pairs_compat=647376 triples=90034 cubes=0
+[l3list] anchor 3722 mask=20643647 list_n=6156 built in 0.00s t=3300.3s
+[l3list] anchor 3723 mask=20643710 list_n=7198 built in 0.00s t=3300.3s
+[l3list] anchor 3724 mask=20643774 list_n=7198 built in 0.00s t=3300.5s
+[chunk] rep0 pair 12300/23299 done triples=90439 cubes=0 t=3307s
+[l3list] anchor 3914 mask=20905790 list_n=7198 built in 0.00s t=3308.1s
+[l3list] anchor 2645 mask=15967807 list_n=1986 built in 0.00s t=3308.5s
+[chunk] rep0 pair 12400/23299 done triples=90545 cubes=0 t=3309s
+[chunk] rep0 pair 12500/23299 done triples=90655 cubes=0 t=3313s
+[l3list] anchor 2646 mask=15967870 list_n=5365 built in 0.00s t=3315.1s
+[chunk] rep0 pair 12600/23299 done triples=91904 cubes=0 t=3322s
+[chunk] rep0 pair 12700/23299 done triples=93519 cubes=0 t=3343s
+[l3list] anchor 2647 mask=15967871 list_n=3000 built in 0.00s t=3364.9s
+[chunk] rep0 pair 12800/23299 done triples=94449 cubes=0 t=3365s
+[chunk] rep0 pair 12900/23299 done triples=95012 cubes=0 t=3390s
+[l3list] anchor 2648 mask=15967934 list_n=5365 built in 0.00s t=3392.5s
+[chunk] rep0 pair 13000/23299 done triples=95522 cubes=0 t=3395s
+[chunk] rep0 pair 13100/23299 done triples=96191 cubes=0 t=3410s
+[l3list] anchor 2649 mask=15967935 list_n=3000 built in 0.00s t=3421.4s
+[chunk] rep0 pair 13200/23299 done triples=96549 cubes=0 t=3422s
+[l3list] anchor 2650 mask=15967998 list_n=4456 built in 0.00s t=3429.1s
+[chunk] rep0 pair 13300/23299 done triples=96959 cubes=0 t=3433s
+[l3list] anchor 2651 mask=15967999 list_n=2500 built in 0.00s t=3463.5s
+[chunk] rep0 pair 13400/23299 done triples=97768 cubes=0 t=3464s
+[l3list] anchor 2652 mask=15968062 list_n=1922 built in 0.00s t=3474.3s
+[chunk] rep0 pair 13500/23299 done triples=98217 cubes=0 t=3475s
+[chunk] rep0 pair 13600/23299 done triples=98901 cubes=0 t=3486s
+[l3list] anchor 2653 mask=15968063 list_n=1516 built in 0.00s t=3496.6s
+[chunk] rep0 pair 13700/23299 done triples=99183 cubes=0 t=3497s
+[chunk] rep0 pair 13800/23299 done triples=99348 cubes=0 t=3503s
+[l3list] anchor 2654 mask=15968126 list_n=2956 built in 0.00s t=3503.5s
+[chunk] rep0 pair 13900/23299 done triples=100247 cubes=0 t=3526s
+[l3list] anchor 2655 mask=15968127 list_n=2508 built in 0.00s t=3534.4s
+[l3list] anchor 2656 mask=15968190 list_n=2956 built in 0.00s t=3541.8s
+[chunk] rep0 pair 14000/23299 done triples=100533 cubes=0 t=3542s
+[chunk] rep0 pair 14100/23299 done triples=100870 cubes=0 t=3553s
+[l3list] anchor 2657 mask=15968191 list_n=2508 built in 0.00s t=3554.3s
+[l3list] anchor 2658 mask=15968254 list_n=2470 built in 0.00s t=3556.4s
+[chunk] rep0 pair 14200/23299 done triples=100934 cubes=0 t=3558s
+[l3list] anchor 2659 mask=15968255 list_n=2244 built in 0.01s t=3558.6s
+[l3list] anchor 2660 mask=15969854 list_n=5352 built in 0.00s t=3558.6s
+[chunk] rep0 pair 14300/23299 done triples=100978 cubes=0 t=3559s
+[chunk] rep0 pair 14400/23299 done triples=101061 cubes=0 t=3559s
+[l3list] anchor 2661 mask=15969855 list_n=2764 built in 0.00s t=3558.6s
+[chunk] rep0 pair 14500/23299 done triples=101082 cubes=0 t=3559s
+[chunk] rep0 pair 14600/23299 done triples=101087 cubes=0 t=3559s
+[l3list] anchor 2662 mask=15969918 list_n=6674 built in 0.00s t=3558.7s
+[chunk] rep0 pair 14700/23299 done triples=101087 cubes=0 t=3559s
+[l3list] anchor 2663 mask=15969919 list_n=4236 built in 0.00s t=3558.7s
+[l3list] anchor 2664 mask=15969982 list_n=5690 built in 0.00s t=3558.7s
+[chunk] rep0 pair 14800/23299 done triples=101090 cubes=0 t=3559s
+[chunk] rep0 pair 14900/23299 done triples=101257 cubes=0 t=3565s
+[l3list] anchor 2665 mask=15969983 list_n=3360 built in 0.00s t=3566.0s
+[l3list] anchor 2666 mask=15970046 list_n=5062 built in 0.00s t=3568.5s
+[chunk] rep0 pair 15000/23299 done triples=101292 cubes=0 t=3569s
+[l3list] anchor 2667 mask=15970047 list_n=3696 built in 0.00s t=3569.2s
+[l3list] anchor 2668 mask=15970110 list_n=5690 built in 0.00s t=3569.2s
+[chunk] rep0 pair 15100/23299 done triples=101319 cubes=0 t=3569s
+[l3list] anchor 2669 mask=15970111 list_n=3360 built in 0.00s t=3576.0s
+[chunk] rep0 pair 15200/23299 done triples=101481 cubes=0 t=3576s
+[l3list] anchor 2670 mask=15970174 list_n=5062 built in 0.00s t=3578.4s
+[l3list] anchor 2671 mask=15970175 list_n=3696 built in 0.00s t=3579.2s
+[chunk] rep0 pair 15300/23299 done triples=101513 cubes=0 t=3579s
+[l3list] anchor 2672 mask=15970238 list_n=5200 built in 0.00s t=3579.2s
+[l3list] anchor 2673 mask=15970239 list_n=3824 built in 0.00s t=3584.8s
+[chunk] rep0 pair 15400/23299 done triples=101589 cubes=0 t=3585s
+[l3list] anchor 2674 mask=15970302 list_n=3824 built in 0.00s t=3586.2s
+[l3list] anchor 2675 mask=15971902 list_n=5352 built in 0.00s t=3586.2s
+[chunk] rep0 pair 15500/23299 done triples=102228 cubes=0 t=3591s
+[progress] stage d t=3600s pairs_raw=15621255 pairs_compat=647376 triples=103185 cubes=0
+[chunk] rep0 pair 15600/23299 done triples=104222 cubes=0 t=3624s
+[l3list] anchor 2676 mask=15971903 list_n=2764 built in 0.00s t=3647.9s
+[chunk] rep0 pair 15700/23299 done triples=104891 cubes=0 t=3649s
+[l3list] anchor 2677 mask=15971966 list_n=5690 built in 0.00s t=3670.3s
+[chunk] rep0 pair 15800/23299 done triples=105409 cubes=0 t=3670s
+[chunk] rep0 pair 15900/23299 done triples=107372 cubes=0 t=3735s
+[l3list] anchor 2678 mask=15971967 list_n=3360 built in 0.00s t=3749.8s
+[l3list] anchor 2679 mask=15972030 list_n=6674 built in 0.00s t=3775.7s
+[chunk] rep0 pair 16000/23299 done triples=107919 cubes=0 t=3776s
+[l3list] anchor 2680 mask=15972031 list_n=4236 built in 0.00s t=3785.3s
+[chunk] rep0 pair 16100/23299 done triples=108087 cubes=0 t=3785s
+[l3list] anchor 2681 mask=15972094 list_n=5062 built in 0.00s t=3785.3s
+[chunk] rep0 pair 16200/23299 done triples=108163 cubes=0 t=3789s
+[l3list] anchor 2682 mask=15972095 list_n=3696 built in 0.00s t=3790.5s
+[l3list] anchor 2683 mask=15972158 list_n=5690 built in 0.00s t=3790.5s
+[chunk] rep0 pair 16300/23299 done triples=108982 cubes=0 t=3804s
+[l3list] anchor 2684 mask=15972159 list_n=3360 built in 0.00s t=3826.7s
+[chunk] rep0 pair 16400/23299 done triples=109660 cubes=0 t=3835s
+[l3list] anchor 2685 mask=15972222 list_n=5200 built in 0.00s t=3838.5s
+[l3list] anchor 2686 mask=15972223 list_n=3824 built in 0.00s t=3867.3s
+[chunk] rep0 pair 16500/23299 done triples=110453 cubes=0 t=3875s
+[l3list] anchor 2687 mask=15972286 list_n=5062 built in 0.00s t=3879.1s
+[l3list] anchor 2688 mask=15972287 list_n=3696 built in 0.00s t=3883.9s
+[l3list] anchor 2689 mask=15972350 list_n=3824 built in 0.00s t=3883.9s
+[chunk] rep0 pair 16600/23299 done triples=110552 cubes=0 t=3884s
+[l3list] anchor 2690 mask=15973950 list_n=4928 built in 0.00s t=3885.8s
+[chunk] rep0 pair 16700/23299 done triples=110776 cubes=0 t=3891s
+[l3list] anchor 2691 mask=15973951 list_n=2516 built in 0.00s t=3894.0s
+[chunk] rep0 pair 16800/23299 done triples=110841 cubes=0 t=3896s
+[l3list] anchor 2692 mask=15974014 list_n=5670 built in 0.00s t=3895.6s
+[l3list] anchor 2693 mask=15974015 list_n=3704 built in 0.00s t=3897.5s
+[l3list] anchor 2694 mask=15974078 list_n=5670 built in 0.00s t=3897.6s
+[chunk] rep0 pair 16900/23299 done triples=110871 cubes=0 t=3898s
+[l3list] anchor 2695 mask=15974079 list_n=3704 built in 0.00s t=3897.6s
+[l3list] anchor 2696 mask=15974142 list_n=4628 built in 0.00s t=3897.6s
+[l3list] anchor 2697 mask=15974206 list_n=5940 built in 0.00s t=3897.6s
+[chunk] rep0 pair 17000/23299 done triples=110871 cubes=0 t=3898s
+[progress] stage d t=3900s pairs_raw=15621255 pairs_compat=647376 triples=110941 cubes=0
+[l3list] anchor 2698 mask=15974207 list_n=3456 built in 0.00s t=3907.4s
+[l3list] anchor 2699 mask=15974270 list_n=5156 built in 0.00s t=3910.4s
+[chunk] rep0 pair 17100/23299 done triples=111085 cubes=0 t=3911s
+[l3list] anchor 2700 mask=15974334 list_n=5156 built in 0.00s t=3911.3s
+[l3list] anchor 2701 mask=15984190 list_n=2936 built in 0.00s t=3911.3s
+[chunk] rep0 pair 17200/23299 done triples=112280 cubes=0 t=3921s
+[chunk] rep0 pair 17300/23299 done triples=114221 cubes=0 t=3946s
+[l3list] anchor 2702 mask=15984191 list_n=1514 built in 0.00s t=3972.4s
+[chunk] rep0 pair 17400/23299 done triples=115292 cubes=0 t=3973s
+[chunk] rep0 pair 17500/23299 done triples=116148 cubes=0 t=3997s
+[l3list] anchor 2703 mask=15984254 list_n=8660 built in 0.00s t=4000.3s
+[chunk] rep0 pair 17600/23299 done triples=120510 cubes=0 t=4126s
+[l3list] anchor 2704 mask=15984255 list_n=5168 built in 0.00s t=4170.8s
+[progress] stage d t=4200s pairs_raw=15621255 pairs_compat=647376 triples=122090 cubes=0
+[l3list] anchor 2705 mask=15984318 list_n=8660 built in 0.00s t=4245.1s
+[chunk] rep0 pair 17700/23299 done triples=122791 cubes=0 t=4245s
+[chunk] rep0 pair 17800/23299 done triples=125404 cubes=0 t=4319s
+[l3list] anchor 2706 mask=15984319 list_n=5168 built in 0.00s t=4350.9s
+[l3list] anchor 2707 mask=15984382 list_n=9876 built in 0.00s t=4397.4s
+[chunk] rep0 pair 17900/23299 done triples=127283 cubes=0 t=4412s
+[l3list] anchor 2708 mask=15984383 list_n=6316 built in 0.00s t=4491.0s
+[progress] stage d t=4500s pairs_raw=15621255 pairs_compat=647376 triples=128715 cubes=0
+[l3list] anchor 2709 mask=15984446 list_n=2976 built in 0.00s t=4531.5s
+[chunk] rep0 pair 18000/23299 done triples=129259 cubes=0 t=4533s
+[chunk] rep0 pair 18100/23299 done triples=130323 cubes=0 t=4589s
+[l3list] anchor 2710 mask=15984447 list_n=2024 built in 0.00s t=4590.8s
+[l3list] anchor 2711 mask=15984510 list_n=7476 built in 0.00s t=4616.4s
+[chunk] rep0 pair 18200/23299 done triples=131418 cubes=0 t=4635s
+[l3list] anchor 2712 mask=15984511 list_n=5041 built in 0.00s t=4651.9s
+[l3list] anchor 2713 mask=15984574 list_n=7476 built in 0.00s t=4667.6s
+[chunk] rep0 pair 18300/23299 done triples=132365 cubes=0 t=4685s
+[l3list] anchor 2714 mask=15984575 list_n=5041 built in 0.00s t=4701.3s
+[l3list] anchor 2715 mask=15984638 list_n=7868 built in 0.00s t=4716.6s
+[l3list] anchor 2716 mask=15986238 list_n=5690 built in 0.00s t=4726.3s
+[chunk] rep0 pair 18400/23299 done triples=132872 cubes=0 t=4726s
+[chunk] rep0 pair 18500/23299 done triples=133102 cubes=0 t=4732s
+[l3list] anchor 2717 mask=15986239 list_n=3360 built in 0.00s t=4733.4s
+[l3list] anchor 2718 mask=15986302 list_n=7628 built in 0.00s t=4736.3s
+[chunk] rep0 pair 18600/23299 done triples=133427 cubes=0 t=4744s
+[l3list] anchor 2719 mask=15986303 list_n=5128 built in 0.01s t=4757.8s
+[l3list] anchor 2720 mask=15986366 list_n=9912 built in 0.01s t=4764.3s
+[chunk] rep0 pair 18700/23299 done triples=133935 cubes=0 t=4779s
+[progress] stage d t=4800s pairs_raw=15621255 pairs_compat=647376 triples=134250 cubes=0
+[l3list] anchor 2721 mask=15986367 list_n=7198 built in 0.00s t=4803.9s
+[l3list] anchor 2722 mask=15986430 list_n=8688 built in 0.01s t=4822.9s
+[l3list] anchor 2723 mask=15986494 list_n=7476 built in 0.00s t=4831.8s
+[chunk] rep0 pair 18800/23299 done triples=134544 cubes=0 t=4832s
+[l3list] anchor 2724 mask=15986495 list_n=5041 built in 0.00s t=4840.7s
+[l3list] anchor 2725 mask=15986558 list_n=7868 built in 0.00s t=4843.2s
+[chunk] rep0 pair 18900/23299 done triples=134643 cubes=0 t=4844s
+[l3list] anchor 2726 mask=15986622 list_n=9918 built in 0.00s t=4845.4s
+[l3list] anchor 2727 mask=15988286 list_n=5690 built in 0.00s t=4856.6s
+[chunk] rep0 pair 19000/23299 done triples=135639 cubes=0 t=4874s
+[l3list] anchor 2728 mask=15988287 list_n=3360 built in 0.00s t=4908.2s
+[chunk] rep0 pair 19100/23299 done triples=136650 cubes=0 t=4917s
+[l3list] anchor 2729 mask=15988350 list_n=9912 built in 0.00s t=4927.7s
+[l3list] anchor 2730 mask=15988351 list_n=7198 built in 0.00s t=5059.3s
+[chunk] rep0 pair 19200/23299 done triples=138745 cubes=0 t=5061s
+[progress] stage d t=5100s pairs_raw=15621255 pairs_compat=647376 triples=139216 cubes=0
+[l3list] anchor 2731 mask=15988414 list_n=7628 built in 0.00s t=5101.1s
+[l3list] anchor 2732 mask=15988415 list_n=5128 built in 0.00s t=5126.7s
+[chunk] rep0 pair 19300/23299 done triples=139847 cubes=0 t=5128s
+[l3list] anchor 2733 mask=15988478 list_n=8688 built in 0.00s t=5131.9s
+[l3list] anchor 2734 mask=15988542 list_n=7476 built in 0.00s t=5156.2s
+[chunk] rep0 pair 19400/23299 done triples=140628 cubes=0 t=5172s
+[l3list] anchor 2735 mask=15988543 list_n=5041 built in 0.00s t=5182.2s
+[l3list] anchor 2736 mask=15988606 list_n=9918 built in 0.00s t=5195.7s
+[l3list] anchor 2737 mask=15988670 list_n=7868 built in 0.00s t=5222.5s
+[chunk] rep0 pair 19500/23299 done triples=141444 cubes=0 t=5227s
+[l3list] anchor 2738 mask=15990334 list_n=5670 built in 0.00s t=5229.6s
+[l3list] anchor 2739 mask=15990335 list_n=3704 built in 0.00s t=5229.6s
+[l3list] anchor 2740 mask=15990398 list_n=7198 built in 0.00s t=5229.6s
+[chunk] rep0 pair 19600/23299 done triples=141480 cubes=0 t=5230s
+[l3list] anchor 2741 mask=15990462 list_n=7198 built in 0.00s t=5236.9s
+[l3list] anchor 2742 mask=15990590 list_n=7868 built in 0.00s t=5241.1s
+[l3list] anchor 2743 mask=16164414 list_n=1858 built in 0.00s t=5242.2s
+[chunk] rep0 pair 19700/23299 done triples=141659 cubes=0 t=5242s
+[chunk] rep0 pair 19800/23299 done triples=141659 cubes=0 t=5242s
+[chunk] rep0 pair 19900/23299 done triples=142564 cubes=0 t=5250s
+[l3list] anchor 3390 mask=20184767 list_n=3992 built in 0.00s t=5252.6s
+[l3list] anchor 3391 mask=20184830 list_n=3824 built in 0.00s t=5252.6s
+[l3list] anchor 3392 mask=20184894 list_n=7628 built in 0.00s t=5252.6s
+[l3list] anchor 3393 mask=20184895 list_n=5128 built in 0.00s t=5252.9s
+[l3list] anchor 3394 mask=20184958 list_n=7198 built in 0.00s t=5252.9s
+[l3list] anchor 3395 mask=20185022 list_n=8688 built in 0.00s t=5253.1s
+[chunk] rep0 pair 20000/23299 done triples=143087 cubes=0 t=5256s
+[chunk] rep0 pair 20100/23299 done triples=143595 cubes=0 t=5264s
+[l3list] anchor 3817 mask=20709182 list_n=7198 built in 0.00s t=5264.4s
+[l3list] anchor 2744 mask=16164415 list_n=996 built in 0.00s t=5264.7s
+[chunk] rep0 pair 20200/23299 done triples=143621 cubes=0 t=5265s
+[chunk] rep0 pair 20300/23299 done triples=143705 cubes=0 t=5267s
+[l3list] anchor 2745 mask=16164478 list_n=2945 built in 0.00s t=5268.4s
+[chunk] rep0 pair 20400/23299 done triples=144144 cubes=0 t=5269s
+[chunk] rep0 pair 20500/23299 done triples=147694 cubes=0 t=5311s
+[chunk] rep0 pair 20600/23299 done triples=149786 cubes=0 t=5350s
+[l3list] anchor 2746 mask=16164479 list_n=1506 built in 0.00s t=5355.0s
+[chunk] rep0 pair 20700/23299 done triples=150637 cubes=0 t=5376s
+[l3list] anchor 2747 mask=16164542 list_n=2446 built in 0.00s t=5386.1s
+[chunk] rep0 pair 20800/23299 done triples=150863 cubes=0 t=5386s
+[chunk] rep0 pair 20900/23299 done triples=151552 cubes=0 t=5398s
+[progress] stage d t=5400s pairs_raw=15621255 pairs_compat=647376 triples=151580 cubes=0
+[l3list] anchor 2748 mask=16164543 list_n=1516 built in 0.00s t=5408.3s
+[chunk] rep0 pair 21000/23299 done triples=151859 cubes=0 t=5408s
+[l3list] anchor 2749 mask=16164606 list_n=2480 built in 0.00s t=5412.5s
+[chunk] rep0 pair 21100/23299 done triples=152030 cubes=0 t=5413s
+[chunk] rep0 pair 21200/23299 done triples=153763 cubes=0 t=5455s
+[l3list] anchor 2750 mask=16164607 list_n=1368 built in 0.00s t=5460.2s
+[l3list] anchor 2751 mask=16164670 list_n=948 built in 0.00s t=5471.0s
+[chunk] rep0 pair 21300/23299 done triples=154004 cubes=0 t=5471s
+[chunk] rep0 pair 21400/23299 done triples=154004 cubes=0 t=5471s
+[l3list] anchor 2752 mask=16164734 list_n=1736 built in 0.00s t=5471.0s
+[chunk] rep0 pair 21500/23299 done triples=154004 cubes=0 t=5471s
+[chunk] rep0 pair 21600/23299 done triples=154346 cubes=0 t=5483s
+[l3list] anchor 2753 mask=16164735 list_n=1512 built in 0.00s t=5483.4s
+[l3list] anchor 2754 mask=16164798 list_n=1225 built in 0.00s t=5483.5s
+[chunk] rep0 pair 21700/23299 done triples=154346 cubes=0 t=5483s
+[l3list] anchor 2755 mask=16164862 list_n=1368 built in 0.00s t=5483.5s
+[chunk] rep0 pair 21800/23299 done triples=154346 cubes=0 t=5483s
+[l3list] anchor 2756 mask=16164863 list_n=1252 built in 0.00s t=5484.4s
+[l3list] anchor 2757 mask=16166462 list_n=5352 built in 0.00s t=5484.4s
+[chunk] rep0 pair 21900/23299 done triples=154448 cubes=0 t=5484s
+[chunk] rep0 pair 22000/23299 done triples=156335 cubes=0 t=5508s
+[chunk] rep0 pair 22100/23299 done triples=157570 cubes=0 t=5534s
+[l3list] anchor 2758 mask=16166463 list_n=2764 built in 0.00s t=5535.0s
+[chunk] rep0 pair 22200/23299 done triples=158038 cubes=0 t=5547s
+[l3list] anchor 2759 mask=16166526 list_n=5690 built in 0.00s t=5552.6s
+[chunk] rep0 pair 22300/23299 done triples=159582 cubes=0 t=5583s
+[l3list] anchor 2760 mask=16166527 list_n=3360 built in 0.00s t=5614.6s
+[chunk] rep0 pair 22400/23299 done triples=160637 cubes=0 t=5633s
+[l3list] anchor 2761 mask=16166590 list_n=5690 built in 0.00s t=5633.6s
+[chunk] rep0 pair 22500/23299 done triples=161617 cubes=0 t=5654s
+[l3list] anchor 2762 mask=16166591 list_n=3360 built in 0.00s t=5667.1s
+[l3list] anchor 2763 mask=16166654 list_n=5200 built in 0.00s t=5678.4s
+[chunk] rep0 pair 22600/23299 done triples=162202 cubes=0 t=5679s
+[progress] stage d t=5700s pairs_raw=15621255 pairs_compat=647376 triples=162780 cubes=0
+[l3list] anchor 2764 mask=16166655 list_n=3824 built in 0.00s t=5706.5s
+[l3list] anchor 2765 mask=16166718 list_n=6674 built in 0.00s t=5715.8s
+[chunk] rep0 pair 22700/23299 done triples=162940 cubes=0 t=5716s
+[l3list] anchor 2766 mask=16166719 list_n=4236 built in 0.00s t=5722.2s
+[chunk] rep0 pair 22800/23299 done triples=163144 cubes=0 t=5722s
+[l3list] anchor 2767 mask=16166782 list_n=5062 built in 0.00s t=5722.2s
+[chunk] rep0 pair 22900/23299 done triples=163232 cubes=0 t=5726s
+[l3list] anchor 2768 mask=16166783 list_n=3696 built in 0.00s t=5726.1s
+[l3list] anchor 2769 mask=16166846 list_n=5062 built in 0.00s t=5726.1s
+[l3list] anchor 2770 mask=16166847 list_n=3696 built in 0.00s t=5730.5s
+[chunk] rep0 pair 23000/23299 done triples=163308 cubes=0 t=5730s
+[l3list] anchor 2771 mask=16166910 list_n=3824 built in 0.00s t=5730.5s
+[l3list] anchor 2772 mask=16168510 list_n=2904 built in 0.00s t=5731.8s
+[chunk] rep0 pair 23100/23299 done triples=163435 cubes=0 t=5733s
+[chunk] rep0 pair 23200/23299 done triples=163809 cubes=0 t=5740s
+[l3list] anchor 2773 mask=16168511 list_n=1516 built in 0.00s t=5742.5s
+[chunk] rep0 pair 23299/23299 done triples=163911 cubes=0 t=5743s
+REP0 DONE pairs=23299 L3_pre_ov12=729122 L3_ov12_bound3=729122 L3_compat_ok=163911 triples=163911 cubes_so_far=0 t=5743s
+REP0 COVERAGE pairs_processed=23299 window=[600779,624078) of P=647376
+ALLDONE target=89 total_cubes=0 t=5743s

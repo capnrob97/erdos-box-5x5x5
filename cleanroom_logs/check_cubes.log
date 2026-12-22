@@ -1,0 +1,11 @@
+$ python3 check_cube.py size5/cube_88.txt
+n = 5
+filled = 88
+GOOD
+exit=0
+
+$ python3 check_cube.py size4/cube_49.txt
+n = 4
+filled = 49
+GOOD
+exit=0

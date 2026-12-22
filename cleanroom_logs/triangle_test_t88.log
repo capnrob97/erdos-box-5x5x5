@@ -1,0 +1,34 @@
+$ ./triangle test
+=== TEST MODE: T=88, fixed L1/L2 from test_C.txt (stages c+d only) ===
+L1=24574846 (pc=19), L2=15576829 (pc=18)
+overlap(L1,L2)=12 -> PASS ; E=0x64aa7c (pc=12)
+Band=[1,20], Budget A cap=120-m(88)=6, excess cap=270-3T=6
+Pool: raw band masks=33539155  after row/col excess filter: 20340750
+L1 at pool index 13849528, L2 at pool index 8151178
+stage c: L3 overlap-12-with-L1 (pre second check): 3030928
+stage c: L3 overlap-12-with-both + Bound 3:        522088
+stage c: L3 candidates after compat + excess prunes: 10
+CUBE #1 total=88 pcs=19 18 17 17 17 masks=24574846 15576829 8343467 14640503 29087181 
+CUBE #2 total=88 pcs=19 18 17 17 17 masks=24574846 15576829 8343467 29087181 14640503 
+CUBE #3 total=88 pcs=19 18 18 16 17 masks=24574846 15576829 14639019 6251895 28964295 
+CUBE #4 total=88 pcs=19 18 18 16 17 masks=24574846 15576829 14639019 23029107 29078983 
+CUBE #5 total=88 pcs=19 18 18 17 16 masks=24574846 15576829 14639019 28964295 6251895 
+CUBE #6 total=88 pcs=19 18 18 17 16 masks=24574846 15576829 14639019 29078983 23029107 
+CUBE #7 total=88 pcs=19 18 17 17 17 masks=24574846 15576829 14640503 8343467 29087181 
+CUBE #8 total=88 pcs=19 18 17 17 17 masks=24574846 15576829 14640503 29087181 8343467 
+CUBE #9 total=88 pcs=19 18 18 16 17 masks=24574846 15576829 31417843 6250283 29071247 
+CUBE #10 total=88 pcs=19 18 18 16 17 masks=24574846 15576829 31417843 8343339 28039055 
+CUBE #11 total=88 pcs=19 18 18 17 16 masks=24574846 15576829 31417843 28039055 8343339 
+CUBE #12 total=88 pcs=19 18 18 17 16 masks=24574846 15576829 31417843 29071247 6250283 
+
+TEST RESULTS:
+  L3 overlap-12-with-L1 (pre second check):          3030928
+  L3 overlap-12-with-both + Bound 3:                 522088
+  L3 after compat + excess prunes:                   10
+  Triples tried (stage d entered):                  10
+  Cubes found:                                      12
+
+real	0m41.879s
+user	0m41.737s
+sys	0m0.136s
+exit=0

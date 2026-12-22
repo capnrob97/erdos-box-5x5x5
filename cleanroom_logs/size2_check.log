@@ -1,0 +1,23 @@
+$ ./check_size4 2 --crosscheck
+compat table built for N=2, LM=16
+random-pair crosscheck mismatches: 0
+[progress] t=0s nodes=1 best=-1 d0=1 d1=0 d2=0
+new best: 7 (nodes=4)
+n = 2
+DFS nodes expanded: 26
+time: 0.00 s
+MAXIMUM filled count of a GOOD cube: 7
+one optimal layer set (sorted by numeric mask value):
+7 15 
+
+Best cube (layers bottom-to-top):
+10
+11
+
+11
+11
+
+real	0m0.007s
+user	0m0.006s
+sys	0m0.001s
+exit=0

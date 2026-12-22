@@ -1,0 +1,27 @@
+n = 4
+DFS nodes expanded: 872177442
+time: 3896.86 s
+MAXIMUM filled count of a GOOD cube: 49
+one optimal layer set (sorted by numeric mask value):
+31711 48510 55230 61171 
+
+Best cube (layers bottom-to-top):
+1110
+1101
+1011
+1111
+
+1101
+1011
+1110
+0111
+
+1011
+1110
+1101
+0111
+
+0111
+0111
+1111
+1100

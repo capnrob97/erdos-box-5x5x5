@@ -1,0 +1,63 @@
+equiv rep0: stage-b pairs P=647376
+[l3list] anchor 857 mask=4188094 list_n=5670 built in 0.00s t=0.6s
+[l3list] anchor 898 mask=7515774 list_n=4735 built in 0.00s t=0.6s
+equiv rep0 pair#0 (4188094,7515774): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=1413725 fast=10 n_ov old=90810 fast=10
+[l3list] anchor 479 mask=3847806 list_n=2841 built in 0.00s t=0.8s
+[l3list] anchor 3221 mask=20113087 list_n=2475 built in 0.00s t=0.8s
+equiv rep0 pair#1 (3847806,20113087): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=341992 fast=188 n_ov old=104099 fast=188
+[l3list] anchor 905 mask=7515967 list_n=1493 built in 0.00s t=1.0s
+equiv rep0 pair#2 (3847806,7515967): old_emit=5 fast_emit=5 LIST_MATCH n_pre old=341992 fast=63 n_ov old=104573 fast=63
+[l3list] anchor 343 mask=3647422 list_n=2446 built in 0.00s t=1.2s
+[l3list] anchor 4039 mask=24307263 list_n=996 built in 0.00s t=1.2s
+equiv rep0 pair#3 (3647422,24307263): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=642765 fast=31 n_ov old=162464 fast=31
+[l3list] anchor 2174 mask=12234558 list_n=2936 built in 0.00s t=1.4s
+[l3list] anchor 4074 mask=24311550 list_n=2470 built in 0.00s t=1.4s
+equiv rep0 pair#4 (12234558,24311550): old_emit=8 fast_emit=8 LIST_MATCH n_pre old=658911 fast=27 n_ov old=187424 fast=27
+[l3list] anchor 1549 mask=8300223 list_n=3000 built in 0.00s t=1.6s
+[l3list] anchor 3162 mask=20096830 list_n=3531 built in 0.00s t=1.6s
+equiv rep0 pair#5 (8300223,20096830): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=1019325 fast=61 n_ov old=39828 fast=61
+[l3list] anchor 2590 mask=15918718 list_n=7862 built in 0.00s t=1.8s
+[l3list] anchor 3874 mask=20889534 list_n=11744 built in 0.00s t=1.8s
+equiv rep0 pair#6 (15918718,20889534): old_emit=40 fast_emit=40 LIST_MATCH n_pre old=658953 fast=41 n_ov old=160928 fast=41
+[l3list] anchor 1741 mask=11712254 list_n=1951 built in 0.00s t=2.1s
+[l3list] anchor 3169 mask=20098622 list_n=3531 built in 0.00s t=2.1s
+equiv rep0 pair#7 (11712254,20098622): old_emit=29 fast_emit=29 LIST_MATCH n_pre old=650850 fast=230 n_ov old=48836 fast=230
+[l3list] anchor 1404 mask=8054783 list_n=5128 built in 0.00s t=2.3s
+[l3list] anchor 1845 mask=11775550 list_n=3728 built in 0.00s t=2.3s
+equiv rep0 pair#8 (8054783,11775550): old_emit=2 fast_emit=2 LIST_MATCH n_pre old=1703642 fast=15 n_ov old=69625 fast=15
+[l3list] anchor 1854 mask=11775870 list_n=2966 built in 0.00s t=2.5s
+[l3list] anchor 4196 mask=24553150 list_n=2945 built in 0.00s t=2.5s
+equiv rep0 pair#9 (11775870,24553150): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=1026792 fast=9 n_ov old=188007 fast=9
+equiv rep1: stage-b pairs P=706827
+[l3list] anchor 6 mask=3320795 list_n=1809 built in 0.00s t=2.9s
+[l3list] anchor 2424 mask=12320473 list_n=5860 built in 0.00s t=2.9s
+equiv rep1 pair#0 (3320795,12320473): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=130486 fast=31 n_ov old=25848 fast=31
+[l3list] anchor 222 mask=3582683 list_n=7156 built in 0.00s t=3.1s
+[l3list] anchor 1860 mask=11729885 list_n=5924 built in 0.00s t=3.1s
+equiv rep1 pair#1 (3582683,11729885): old_emit=5 fast_emit=5 LIST_MATCH n_pre old=134378 fast=61 n_ov old=38743 fast=61
+[l3list] anchor 2818 mask=16165849 list_n=4417 built in 0.00s t=3.4s
+[l3list] anchor 3231 mask=20097757 list_n=3566 built in 0.00s t=3.4s
+equiv rep1 pair#2 (16165849,20097757): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=641747 fast=116 n_ov old=51402 fast=116
+[l3list] anchor 551 mask=3862489 list_n=5365 built in 0.00s t=3.6s
+[l3list] anchor 2938 mask=16235231 list_n=3704 built in 0.00s t=3.6s
+equiv rep1 pair#3 (3862489,16235231): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=650561 fast=7 n_ov old=162707 fast=7
+[l3list] anchor 131 mask=3390173 list_n=4735 built in 0.00s t=3.8s
+[l3list] anchor 979 mask=7531225 list_n=1763 built in 0.00s t=3.8s
+equiv rep1 pair#4 (3390173,7531225): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=334899 fast=248 n_ov old=53012 fast=248
+[l3list] anchor 956 mask=7518975 list_n=1516 built in 0.00s t=4.0s
+[l3list] anchor 2007 mask=11971545 list_n=3780 built in 0.00s t=4.0s
+equiv rep1 pair#5 (7518975,11971545): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=1012700 fast=31 n_ov old=107095 fast=31
+[l3list] anchor 244 mask=3583961 list_n=4735 built in 0.00s t=4.2s
+[l3list] anchor 1918 mask=11778815 list_n=4484 built in 0.00s t=4.2s
+equiv rep1 pair#6 (3583961,11778815): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=334899 fast=31 n_ov old=90911 fast=31
+[l3list] anchor 1593 mask=8301275 list_n=7862 built in 0.00s t=4.4s
+[l3list] anchor 3373 mask=20164317 list_n=7862 built in 0.00s t=4.4s
+equiv rep1 pair#7 (8301275,20164317): old_emit=86 fast_emit=86 LIST_MATCH n_pre old=658953 fast=94 n_ov old=153934 fast=94
+[l3list] anchor 921 mask=7514847 list_n=958 built in 0.00s t=4.6s
+[l3list] anchor 5160 mask=29028089 list_n=2000 built in 0.00s t=4.6s
+equiv rep1 pair#8 (7514847,29028089): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=320841 fast=15 n_ov old=86750 fast=15
+[l3list] anchor 1373 mask=8039129 list_n=3526 built in 0.00s t=4.8s
+[l3list] anchor 3608 mask=20425727 list_n=3696 built in 0.00s t=4.8s
+equiv rep1 pair#9 (8039129,20425727): old_emit=0 fast_emit=0 LIST_MATCH n_pre old=142670 fast=31 n_ov old=21297 fast=31
+equiv SUMMARY: 20/20 pairs LIST_MATCH t=4.8s
+EQUIV OK
